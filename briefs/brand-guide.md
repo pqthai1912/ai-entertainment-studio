@@ -23,7 +23,7 @@ Mọi tập phim phải xoay quanh 2 nhân vật chính dưới đây để xây
 
 ### Nhân vật 2: Mỡ (Mèo mướp vàng vỉa hè)
 - **Tính cách:** Mèo mướp cam béo ú sống ở quán cà phê trước cửa công ty. Không nói nhiều, chuyên nhìn Minh bằng ánh mắt khinh bỉ nhẹ nhưng vẫn hay ngồi cạnh nghe Minh than thở.
-- **Voice Lock (Founder chốt 2026-12-14):** Mỡ nói **giọng tiếng Nhật kiểu mèo (`...にゃ / nya nya`, trầm hoặc tỉnh rụi phán xét)**, kèm **phụ đề tiếng Việt (Vietsub)** hiển thị trên màn hình để người xem đọc là hiểu ngay (giữ nguyên chuẩn 1 lớp phụ đề duy nhất căn giữa `x = 540`).
+- **Voice Lock (Founder chốt 2026-12-14):** Mỡ nói **giọng tiếng Nhật cao/dễ thương kiểu mèo (`...にゃ / nya nya`)** — tạo độ tương phản hài hước với ánh mắt khinh bỉ tỉnh rụi — nhấn rõ tiếng **`にゃ` (`nya`)** ở cuối mọi câu (tránh đọc lướt thành `na`), kèm **phụ đề tiếng Việt (Vietsub)** hiển thị trên màn hình (giữ nguyên chuẩn 1 lớp phụ đề duy nhất căn giữa `x = 540`).
 - **Visual Lock (EN):** `chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers`.
 
 ### Bối cảnh lặp lại (Recurring Locations)

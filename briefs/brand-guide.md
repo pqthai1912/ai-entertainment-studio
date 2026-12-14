@@ -91,9 +91,9 @@ Mỗi tập dài **45–60 giây** (tối đa **110–140 từ** lời thoại),
 
 Khi MCP `google-flow` đã được Dev gắn vào agent của Studio và Founder đã đăng nhập `https://flow.google.com` trên Chrome Remote Debugging (`--remote-debugging-port=9222`, profile `~/.flow-chrome`):
 
-1. **Khởi tạo IP 1 lần duy nhất (`assets/flow_characters.json`):**
+1. **Khởi tạo IP 1 lần duy nhất (`assets/flow_characters.json`, trong project `Minh & Mỡ` — `project_id: 6fbb16d6-2d70-49da-b8a2-0334946a327d`):**
    - Trước khi dựng tập mới, kiểm tra tệp `assets/flow_characters.json`.
-   - Xác minh và dùng lại ID đã lưu. Khi Producer bàn giao khởi tạo, kiểm tra báo giá và chỉ tạo nhân vật còn thiếu theo mô tả EN ở mục 2. MCP ghi `project_id` và ID đã xác minh vào `assets/flow_characters.json`.
+   - Theo quyết định của Founder ngày 2026-12-14 (item 35), **dùng 2 ảnh tham chiếu Nano Banana trong đúng project `Minh & Mỡ` thay cho Character Builder**. Xác minh và dùng lại ID đã lưu; khi Producer bàn giao khởi tạo, kiểm tra báo giá (`dry_run: true`, trần cộng dồn 20 credit) và chỉ tạo ảnh tham chiếu còn thiếu cho Minh và Mỡ theo mô tả EN ở mục 2 + Style Prefix/Suffix ở mục 3, rồi lưu `project_id` và ID ảnh tham chiếu thật vào `assets/flow_characters.json`.
 2. **Chiến lược Hybrid tiết kiệm credit:**
    - Chỉ gắn `"motion": "hero"` cho **TỐI ĐA 3 cảnh/tập** (ưu tiên **Cảnh 1 Hook `0–3s`** và **Cảnh chốt Punchline**).
    - Các cảnh còn lại tạo ảnh tĩnh (**Nano Banana** trong Flow) rồi ghép zoom/pan bằng FFmpeg.
@@ -102,7 +102,7 @@ Khi MCP `google-flow` đã được Dev gắn vào agent của Studio và Founde
    - **Ngân sách khởi tạo IP 1 lần (`assets/flow_characters.json` cho Minh & Mỡ):** Tối đa **20 credit** (tách riêng, không tính vào trần mỗi tập).
    - Chạy `dry_run: true` để xem báo giá trước mỗi lệnh tạo ảnh, video hoặc chân dung. Nếu thiếu báo giá hoặc vượt trần, dừng và báo Producer. Giữ nguyên mã cảnh khi đối soát một lệnh đã gửi.
 4. **Hậu kỳ clip `"hero"` đồng bộ chất đất sét:**
-   - Khi tạo clip `"hero"`, bắt buộc truyền `character_ids` của Minh/Mỡ và chọn tỷ lệ **`9:16`**.
+   - Khi tạo clip `"hero"`, bắt buộc truyền `character_ids` của Minh và/hoặc Mỡ theo storyboard đã duyệt và chọn tỷ lệ **`9:16`**.
    - Sau khi export MP4, chạy `bash tools/claymation_post.sh INPUT OUTPUT.mp4` để lấy nhịp stop-motion (`fps=12,fps=24`). Dùng script trên bản ghép có audio để chuẩn hóa toàn tập về **`-14 LUFS`**.
 5. **Xử lý lỗi an toàn (KHÔNG retry mù quáng):**
    - Nếu MCP báo lỗi **reCAPTCHA**, **mất phiên đăng nhập Google**, **hết credit**, hoặc **không tìm thấy nút trên UI** → **DỪNG NGAY lập tức** và tag Producer báo rõ lỗi để Founder xử lý trực tiếp trên Chrome (hoặc duyệt qua Orca Mobile). Tuyệt đối không tự vượt CAPTCHA hay lặp lệnh mù quáng.

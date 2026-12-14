@@ -1,0 +1,401 @@
+{
+  "duration_seconds": 51,
+  "width": 1080,
+  "height": 1920,
+  "encoded_frames": 1224,
+  "motion_fps": 12,
+  "unique_source_slots": 612,
+  "export_fps": 24,
+  "video_codec": "H.264",
+  "audio_codec": "AAC stereo 48 kHz",
+  "decode_errors": false,
+  "black_frames": 0,
+  "subtitle_cues": 14,
+  "caption_center_x": 540,
+  "subtitle_max_width": 728,
+  "text_bottom_max": 1432,
+  "min_aac_to_pcm_speech_correlation": 0.99937,
+  "lufs_i": -14.27,
+  "dbtp": -1.41,
+  "sha256": "251a07ca5a842b3882b0e08e37c09f477b01090e6591fdb6691c73a090c666b1",
+  "bgm_relative_rms_db": -22.0,
+  "bgm_fade_seconds": [
+    39.7,
+    39.85
+  ],
+  "foley_events": [
+    {
+      "at_seconds": 0.2,
+      "file": "sfx_pop_cork.mp3",
+      "duration": 0.28,
+      "gain": 0.37,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -31.93
+    },
+    {
+      "at_seconds": 4.5,
+      "file": "sfx_office_keyboard_tap.mp3",
+      "duration": 0.72,
+      "gain": 0.6,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -27.74
+    },
+    {
+      "at_seconds": 12,
+      "file": "sfx_office_mouse_click.mp3",
+      "duration": 0.24,
+      "gain": 0.54,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -28.65
+    },
+    {
+      "at_seconds": 15.8,
+      "file": "sfx_comedy_guitar_pluck.mp3",
+      "duration": 0.68,
+      "gain": 0.55,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -24.47
+    },
+    {
+      "at_seconds": 18.2,
+      "file": "sfx_office_chat_ping.mp3",
+      "duration": 0.32,
+      "gain": 0.66,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -18.03
+    },
+    {
+      "at_seconds": 26,
+      "file": "sfx_transition_whoosh_soft.mp3",
+      "duration": 0.39,
+      "gain": 0.62,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -26.64
+    },
+    {
+      "at_seconds": 27.2,
+      "file": "sfx_cafe_glass_clink.mp3",
+      "duration": 0.47,
+      "gain": 0.55,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -28.49
+    },
+    {
+      "at_seconds": 34,
+      "file": "sfx_cat_purr_cozy.mp3",
+      "duration": 0.88,
+      "gain": 0.56,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -28.34
+    },
+    {
+      "at_seconds": 38.5,
+      "file": "sfx_comedy_woodblock_slip.mp3",
+      "duration": 0.49,
+      "gain": 0.53,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -19.94
+    },
+    {
+      "at_seconds": 39.8,
+      "file": "sfx_comedy_pizzicato_drop.mp3",
+      "duration": 0.27,
+      "gain": 0.6,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -18.86
+    },
+    {
+      "at_seconds": 45.4,
+      "file": "sfx_comedy_rimshot.mp3",
+      "duration": 0.64,
+      "gain": 0.69,
+      "pitch_percent": 0,
+      "mixed_peak_dbfs": -17.65
+    },
+    {
+      "at_seconds": 46.1,
+      "file": "sfx_cat_mew_short.mp3",
+      "duration": 0.44,
+      "gain": 0.63,
+      "pitch_percent": 0,
+      "peak_relative_to_voice_db": -16,
+      "mixed_peak_dbfs": -18.27
+    }
+  ],
+  "asset_files": [
+    "bgm_kitchen_banter_acoustic.mp3",
+    "sfx_cafe_glass_clink.mp3",
+    "sfx_cat_mew_short.mp3",
+    "sfx_cat_purr_cozy.mp3",
+    "sfx_comedy_guitar_pluck.mp3",
+    "sfx_comedy_pizzicato_drop.mp3",
+    "sfx_comedy_rimshot.mp3",
+    "sfx_comedy_woodblock_slip.mp3",
+    "sfx_office_chat_ping.mp3",
+    "sfx_office_keyboard_tap.mp3",
+    "sfx_office_mouse_click.mp3",
+    "sfx_pop_cork.mp3",
+    "sfx_transition_whoosh_soft.mp3"
+  ],
+  "sigh": {
+    "start": 40.13,
+    "end": 40.482,
+    "peak_dbfs": -19.5,
+    "tempo": 1.0
+  },
+  "rimshot_gap_seconds": 1.8899,
+  "mew_gap_seconds": 0.14,
+  "bgm_silent_from": 39.85,
+  "voicevox_credit": "VOICEVOX:白上虎太郎",
+  "direct_listening_verified": false,
+  "title": "Mang cơm nhà tiết kiệm 40 nghìn và cái kết lúc 3 giờ chiều",
+  "script_commit": "6ff217a",
+  "dialogue_only_subtitles": true,
+  "subtitle_margin_difference_px": 0,
+  "caption_bottoms_by_scene": [
+    1280,
+    1280,
+    1432,
+    1432,
+    1432,
+    1432,
+    1432,
+    1432
+  ],
+  "paired_luma_difference": 0.248,
+  "between_pose_luma_difference": 1.5912,
+  "blink_sequences": [
+    {
+      "scene": 1,
+      "actor": "Minh",
+      "frames": [
+        18,
+        20,
+        22,
+        26
+      ],
+      "closed_vs_open_mae": 10.37
+    },
+    {
+      "scene": 2,
+      "actor": "Minh",
+      "frames": [
+        100,
+        102,
+        104,
+        108
+      ],
+      "closed_vs_open_mae": 12.8
+    },
+    {
+      "scene": 3,
+      "actor": "Minh",
+      "frames": [
+        284,
+        286,
+        288,
+        292
+      ],
+      "closed_vs_open_mae": 10.69
+    },
+    {
+      "scene": 4,
+      "actor": "Minh",
+      "frames": [
+        448,
+        450,
+        452,
+        456
+      ],
+      "closed_vs_open_mae": 8.59
+    },
+    {
+      "scene": 5,
+      "actor": "Minh",
+      "frames": [
+        644,
+        646,
+        648,
+        652
+      ],
+      "closed_vs_open_mae": 10.78
+    },
+    {
+      "scene": 5,
+      "actor": "Mỡ",
+      "frames": [
+        668,
+        670,
+        672,
+        676
+      ],
+      "closed_vs_open_mae": 10.23
+    },
+    {
+      "scene": 6,
+      "actor": "Minh",
+      "frames": [
+        812,
+        814,
+        816,
+        820
+      ],
+      "closed_vs_open_mae": 13.24
+    },
+    {
+      "scene": 6,
+      "actor": "Mỡ",
+      "frames": [
+        832,
+        834,
+        836,
+        840
+      ],
+      "closed_vs_open_mae": 10.96
+    },
+    {
+      "scene": 7,
+      "actor": "Mỡ",
+      "frames": [
+        968,
+        970,
+        972,
+        976
+      ],
+      "closed_vs_open_mae": 12.84
+    },
+    {
+      "scene": 8,
+      "actor": "Mỡ",
+      "frames": [
+        1114,
+        1116,
+        1118,
+        1122
+      ],
+      "closed_vs_open_mae": 15.65
+    }
+  ],
+  "srt_matches_signed_dialogue_timing": true,
+  "review": {
+    "start": 39,
+    "end": 51,
+    "audio_matches_final_mp4": true
+  },
+  "automated_speech_check": {
+    "model": "faster-whisper-small",
+    "source_sha256": "251a07ca5a842b3882b0e08e37c09f477b01090e6591fdb6691c73a090c666b1",
+    "cues": [
+      {
+        "cue": 1,
+        "language": "vi",
+        "time": [
+          0.12,
+          1.2041458333333332
+        ],
+        "text": "Hôm nay mình mang cơm nhà."
+      },
+      {
+        "cue": 2,
+        "language": "vi",
+        "time": [
+          1.3141458333333333,
+          2.9523125
+        ],
+        "text": "quyết tâm thiết kiệm để cuối năm có dư."
+      },
+      {
+        "cue": 13,
+        "language": "ja",
+        "time": [
+          40.64,
+          43.5100625
+        ],
+        "text": "節約した分より高いの飲んでるにゃー"
+      },
+      {
+        "cue": 14,
+        "language": "ja",
+        "time": [
+          46.68,
+          49.884229166666664
+        ],
+        "text": "君の節約もだいたいこんな感じかにゃー"
+      }
+    ]
+  },
+  "speech_retakes": [
+    {
+      "cue": 2,
+      "take": "01-02.wav",
+      "baseline_transcript": "Quyết tâm tiếp thiệp để cuối năm có dư.",
+      "selected_transcript": "quyết tâm thiết kiệm để cuối năm có dư.",
+      "updated": true,
+      "isolated_score": 0.9831
+    },
+    {
+      "cue": 3,
+      "take": "02-01.wav",
+      "baseline_transcript": "Sao dở sáng dậy nấu cơm",
+      "selected_transcript": "6h sáng dạy nấu cơm.",
+      "updated": true,
+      "isolated_score": 0.9474
+    },
+    {
+      "cue": 4,
+      "take": "02-02.wav",
+      "baseline_transcript": "chưa đã tốn 40.000 tiền ăn ngoài.",
+      "selected_transcript": "chưa đỡ tốn 40.000 tiền ăn ngoài.",
+      "updated": true,
+      "isolated_score": 0.9375
+    },
+    {
+      "cue": 6,
+      "take": "03-02.wav",
+      "baseline_transcript": "Cuối năm chắc chắn đủ được chiếc xe mới.",
+      "selected_transcript": "Cuối năm chắc chắn đổi được chiếc xe mới.",
+      "updated": true,
+      "isolated_score": 1.0
+    },
+    {
+      "cue": 7,
+      "take": "04-01.wav",
+      "baseline_transcript": "3h chiều phong du đặt nước",
+      "selected_transcript": "3h chiều phong du đặt nước",
+      "updated": false,
+      "isolated_score": 0.875
+    },
+    {
+      "cue": 8,
+      "take": "04-02.wav",
+      "baseline_transcript": "Tiếp kiệm cả chưa rồi, thưởng nhẹ một ly.",
+      "selected_transcript": "Tiết kiệm cả chưa rồi, thưởng nhẹ một ly.",
+      "updated": true,
+      "isolated_score": 0.9355
+    },
+    {
+      "cue": 9,
+      "take": "05-01.wav",
+      "baseline_transcript": "Chà sữa cỡ lớn, thêm kem trứng, thêm chân châu.",
+      "selected_transcript": "Chà sữa cỡ lớn, thêm kem trứng, thêm chân châu.",
+      "updated": false,
+      "isolated_score": 0.8857
+    },
+    {
+      "cue": 11,
+      "take": "06-01.wav",
+      "baseline_transcript": "Nguyên tính ra vẫn lời",
+      "selected_transcript": "nhưng tính ra vẫn lời.",
+      "updated": true,
+      "isolated_score": 1.0
+    },
+    {
+      "cue": 12,
+      "take": "06-02.wav",
+      "baseline_transcript": "tinh thần vui vẻ thì làm việc mới dạo quả.",
+      "selected_transcript": "Tinh thần vui vẻ thì làm việc mới hiệu quả.",
+      "updated": true,
+      "isolated_score": 1.0
+    }
+  ]
+}

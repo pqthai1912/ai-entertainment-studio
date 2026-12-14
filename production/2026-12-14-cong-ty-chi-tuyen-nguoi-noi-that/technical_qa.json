@@ -1,0 +1,40 @@
+{
+  "duration_seconds": 49.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "30/1",
+  "frames": 1470,
+  "subtitle_cues": 14,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_hz": 48000,
+  "av_duration_difference_seconds": 0.0,
+  "integrated_lufs": -14.21,
+  "true_peak_dbtp": -1.48,
+  "black_frames_at_98_percent": 0,
+  "decode_errors": false,
+  "file_bytes": 16732574,
+  "sha256": "2afbcd3b7eea9e221010c2238387a9f51d344ad69a14bc5d138a9359a598f623",
+  "subtitle_matches_approved_script": true,
+  "music_zero_from_seconds": 30.0,
+  "max_audio_mux_offset_ms": 0.0,
+  "revision": 2,
+  "script_revision_commit": "dddc782",
+  "revision_scene": 5,
+  "replaced_text": "Còi hú, đèn đỏ bật. Ghế rung, Minh giật nảy!",
+  "v1_sha256": "eb2d53eef5b568fe05ab157394feee61fc27ead4767a929bca824cb4e17c79b5",
+  "unchanged_video_packets_outside_scene": 1365,
+  "master_pcm_identical_outside_scene": true,
+  "other_srt_cues_identical": true,
+  "scene_05_voice_gain_db": -0.14,
+  "v2_cue": {
+    "id": 5,
+    "start": 12.59,
+    "end": 15.24,
+    "speech_seconds": 2.54,
+    "additional_tempo": 1.0,
+    "caption": "Còi hú, đèn đỏ bật. Ghế\nrung, Minh giật nảy!"
+  }
+}

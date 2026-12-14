@@ -1,0 +1,252 @@
+{
+  "title": "Công ty chỉ tuyển người nói thật",
+  "episode": "02",
+  "approved_script": "scripts/2026-12-14-cong-ty-chi-tuyen-nguoi-noi-that.md",
+  "approved_commit": "5ed16bf",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_seconds": 49,
+  "aspect_ratio": "9:16",
+  "visual_style": "Original stylized cinematic 3D, contemporary Vietnamese workplace comedy, Midnight Navy #0F172A, Amber Gold #F59E0B, Electric Magenta #EC4899, mint-green honesty signal, white accessible captions.",
+  "continuity": {
+    "Minh": "Same original character identity as episode 1, Vietnamese man about 25, thin dark round frames, tousled swept black hair. White button-up with rolled sleeves and dark trousers in this episode.",
+    "Hung": "Same original middle-aged Vietnamese man with stern square face, dark side part with gray temples, charcoal-gray jacket, white open collar.",
+    "Linh": "Same young Vietnamese woman, chin-length dark bob with uneven bangs, cream cardigan and sage top, kraft clipboard in this episode.",
+    "set": "Single walnut conference table with amber lit oak slats and tinted navy glass. Hùng and Linh on the panel side, Minh on the candidate side. Fictional tabletop console, dark beveled casing, amber analog dial, magenta/green horizontal status lamps and one signal cable kept spatially coherent."
+  },
+  "generation": {
+    "voice": "VieNeu-TTS v3 Turbo ONNX, Hải Đăng, same narrator preset as episode 1.",
+    "visuals": "ImageGen reference sheets and episode 1 cast references. Portrait camera moves, inserts, original graphics and a stylized puff composited over the plates.",
+    "audio": "Original jazz/funk cue, stops at 30.00 seconds. Original stylized sound effects. Integrated target: -14 LUFS, true peak below -1 dBTP.",
+    "safe_subtitles": {
+      "top_min_px": 220,
+      "bottom_min_px": 320,
+      "right_min_px": 140
+    },
+    "reference_sheets": [
+      {
+        "sheet": "A",
+        "asset": "exec-4ee3ed88-0998-44a9-aecd-b7e8f7e1094a.png",
+        "references": [
+          "Tập 1 / visuals/B4.png",
+          "Tập 1 / visuals/C1.png"
+        ],
+        "prompt_en": "A new production storyboard sheet for a stylized cinematic 3D Vietnamese workplace comedy. Exactly FOUR fully rendered separate portrait panels in a perfect 2 columns x 2 rows grid; seams exactly x=50% and y=50%; no borders, captions, letters, numbers, logos or margins. Preserve the original character identities from the reference images: Minh is the 25-year-old Vietnamese man with black tousled side-swept hair, brown eyes and thin round dark glasses. In THIS episode Minh ALWAYS wears a crisp white button-up shirt with sleeves rolled to his elbows and dark trousers. No hoodie, no backpack, no drawstrings. Hùng is the stern middle-aged Vietnamese man with a square face, bushy straight brows and neatly swept black hair with gray temples, same gray suit and white open-collar shirt. Linh is the young Vietnamese woman with chin-length dark bob with uneven bangs, cream cardigan and pale sage top, carrying a kraft clipboard. Set every panel in the same modern Ho Chi Minh City office interview room with deep midnight navy tinted glass, thin vertical oak wall slats, a walnut rectangular conference table, warm amber key light and subtle cool fill. Original fictional truth meter prop: a small chamfered rectangular dark-navy desktop console about the size of a toaster, large round amber-backlit analog gauge with a simple thin dark needle, two slim LED bars below, a single cable leading off toward Minh's graphite upholstered office chair with luminous blue-pink LED strips. Treat as a harmless office comedy gadget, all graphics in it blank, stylized for animation. Feature-quality 3D character animation look, expressive original faces, soft directional lighting, tactile materials. Group up to two characters within central 80% width where requested because each panel is cropped to 9:16; leave the lower quarter suitable for later editorial captions. Ensure all story details exist in the upper 72% of each cell. TOP LEFT: tense 43mm close-up featuring the foreground truth meter near the lower left, a medium close-up of Minh seated on the far side behind the device with sweat at his right temple and side-eye toward it; strips on chair glow dim cyan and pink, dark cool glass. TOP RIGHT: 45mm medium two-shot showing Hùng seated on the left leaning back with his hand casually tapping the device on the walnut table and Linh seated to his right with her clipboard and pen, dry polite expression, both faces clearly visible. BOTTOM LEFT: cinematic over-the-shoulder from directly behind Minh in white, his shoulder only along left edge, Hùng center in 50mm framing leaning forward, amber rim light and the truth meter in perspective on the table, stern interview question. BOTTOM RIGHT: tighter 65mm isolated close-up of Minh in the same white rolled-sleeve shirt, chest-up, showing a very big overly confident grin and holding up one small confident fist near his shoulder. Modern stylish Vietnamese office motifs, clean cinematic atmosphere. This is new content, no reuse of the previous episode's clothes or shots."
+      },
+      {
+        "sheet": "B",
+        "asset": "exec-406b6d02-e01d-4b50-b71d-b714d1bc5b24.png",
+        "references": [
+          "Tập 2 / sheet A"
+        ],
+        "prompt_en": "A new production storyboard sheet for a stylized cinematic 3D Vietnamese workplace comedy. Exactly FOUR fully rendered separate portrait panels in a perfect 2 columns x 2 rows grid; seams exactly x=50% and y=50%; no borders, captions, letters, numbers, logos or margins. Preserve the original character identities from the reference images: Minh is the 25-year-old Vietnamese man with black tousled side-swept hair, brown eyes and thin round dark glasses. In THIS episode Minh ALWAYS wears a crisp white button-up shirt with sleeves rolled to his elbows and dark trousers. No hoodie, no backpack, no drawstrings. Hùng is the stern middle-aged Vietnamese man with a square face, bushy straight brows and neatly swept black hair with gray temples, same gray suit and white open-collar shirt. Linh is the young Vietnamese woman with chin-length dark bob with uneven bangs, cream cardigan and pale sage top, carrying a kraft clipboard. Set every panel in the same modern Ho Chi Minh City office interview room with deep midnight navy tinted glass, thin vertical oak wall slats, a walnut rectangular conference table, warm amber key light and subtle cool fill. Original fictional truth meter prop: a small chamfered rectangular dark-navy desktop console about the size of a toaster, large round amber-backlit analog gauge with a simple thin dark needle, two slim LED bars below, a single cable leading off toward Minh's graphite upholstered office chair with luminous blue-pink LED strips. Treat as a harmless office comedy gadget, all graphics in it blank, stylized for animation. Feature-quality 3D character animation look, expressive original faces, soft directional lighting, tactile materials. Group up to two characters within central 80% width where requested because each panel is cropped to 9:16; leave the lower quarter suitable for later editorial captions. Ensure all story details exist in the upper 72% of each cell. Use the input sheet to lock exact face models, clothing, lens characterization, room backdrop, chair, desk and meter. Generate four NEW shots. TOP LEFT: portrait 39mm medium of Minh in white jolting upward in his graphite LED interview chair with both hands raised involuntarily, hair tousled, Magenta and cyan reflections, the same truth meter on table bottom left and Linh lowering her head to hide laughter at right in the back plane. TOP RIGHT: 44mm medium of Minh recovering, rubbing back of his dark swept hair with one hand and telling the honest answer with his other palm up, nervous but sincere smile, a bright green light on the lower status lamp of the same box. BOTTOM LEFT: separate 70mm close-up of seated Hùng looking concerned, arms folded and brow furrowed, gray suit, same oak slatted background with amber and navy. BOTTOM RIGHT: seated Minh and Linh in the same frame, Minh clasping his hands over the table and telling the truth with an awkward earnest look, Linh making notes on her clipboard with her head tilted, same cream cardigan, hair and olive top. Sufficient separation of all faces. The meter's status bars may glow green in the truth shots. No embedded text."
+      },
+      {
+        "sheet": "C",
+        "asset": "exec-cf985ff5-f8f4-4d08-b98c-3c1e9b741a22.png",
+        "references": [
+          "Tập 2 / sheet A"
+        ],
+        "prompt_en": "A new production storyboard sheet for a stylized cinematic 3D Vietnamese workplace comedy. Exactly FOUR fully rendered separate portrait panels in a perfect 2 columns x 2 rows grid; seams exactly x=50% and y=50%; no borders, captions, letters, numbers, logos or margins. Preserve the original character identities from the reference images: Minh is the 25-year-old Vietnamese man with black tousled side-swept hair, brown eyes and thin round dark glasses. In THIS episode Minh ALWAYS wears a crisp white button-up shirt with sleeves rolled to his elbows and dark trousers. No hoodie, no backpack, no drawstrings. Hùng is the stern middle-aged Vietnamese man with a square face, bushy straight brows and neatly swept black hair with gray temples, same gray suit and white open-collar shirt. Linh is the young Vietnamese woman with chin-length dark bob with uneven bangs, cream cardigan and pale sage top, carrying a kraft clipboard. Set every panel in the same modern Ho Chi Minh City office interview room with deep midnight navy tinted glass, thin vertical oak wall slats, a walnut rectangular conference table, warm amber key light and subtle cool fill. Original fictional truth meter prop: a small chamfered rectangular dark-navy desktop console about the size of a toaster, large round amber-backlit analog gauge with a simple thin dark needle, two slim LED bars below, a single cable leading off toward Minh's graphite upholstered office chair with luminous blue-pink LED strips. Treat as a harmless office comedy gadget, all graphics in it blank, stylized for animation. Feature-quality 3D character animation look, expressive original faces, soft directional lighting, tactile materials. Group up to two characters within central 80% width where requested because each panel is cropped to 9:16; leave the lower quarter suitable for later editorial captions. Ensure all story details exist in the upper 72% of each cell. Use the input sheet to lock exact cast, wardrobe, walnut conference room, graphite chair and meter. Generate four NEW shots. TOP LEFT: warm lively two shot from side of table showing Minh in white on left and relieved, Hùng on right laughing and offering a handshake, Hùng's free hand rests on the table, both faces are central enough for cropping; the navy tabletop meter is in focus at lower middle. TOP RIGHT: tight 64mm close-up Minh in white touching the rim of his unmistakable round metal glasses with his index finger and smiling knowingly, his brown eyes in focus, a narrow natural lens glint. BOTTOM LEFT: look over the edge of Hùng's gray shoulder at Minh now composed with arms folded, looking confidently off-camera at Hùng, and Linh leaning forward with widened eyes in cream cardigan, same room at night. BOTTOM RIGHT: tight three-quarter shot Hùng sits upright, smiling too confidently and holding his hand against his gray suit lapel, chin tilted up as he makes his boast. Glowing meter is barely visible far below his face. Keep cast and room consistent, no added graphics."
+      },
+      {
+        "sheet": "D",
+        "asset": "exec-75d1e64e-a780-470d-90f3-32359aaef9c9.png",
+        "references": [
+          "Tập 2 / sheet A"
+        ],
+        "prompt_en": "A new production storyboard sheet for a stylized cinematic 3D Vietnamese workplace comedy. Exactly FOUR fully rendered separate portrait panels in a perfect 2 columns x 2 rows grid; seams exactly x=50% and y=50%; no borders, captions, letters, numbers, logos or margins. Preserve the original character identities from the reference images: Minh is the 25-year-old Vietnamese man with black tousled side-swept hair, brown eyes and thin round dark glasses. In THIS episode Minh ALWAYS wears a crisp white button-up shirt with sleeves rolled to his elbows and dark trousers. No hoodie, no backpack, no drawstrings. Hùng is the stern middle-aged Vietnamese man with a square face, bushy straight brows and neatly swept black hair with gray temples, same gray suit and white open-collar shirt. Linh is the young Vietnamese woman with chin-length dark bob with uneven bangs, cream cardigan and pale sage top, carrying a kraft clipboard. Set every panel in the same modern Ho Chi Minh City office interview room with deep midnight navy tinted glass, thin vertical oak wall slats, a walnut rectangular conference table, warm amber key light and subtle cool fill. Original fictional truth meter prop: a small chamfered rectangular dark-navy desktop console about the size of a toaster, large round amber-backlit analog gauge with a simple thin dark needle, two slim LED bars below, a single cable leading off toward Minh's graphite upholstered office chair with luminous blue-pink LED strips. Treat as a harmless office comedy gadget, all graphics in it blank, stylized for animation. Feature-quality 3D character animation look, expressive original faces, soft directional lighting, tactile materials. Group up to two characters within central 80% width where requested because each panel is cropped to 9:16; leave the lower quarter suitable for later editorial captions. Ensure all story details exist in the upper 72% of each cell. Use the input sheet to lock exact cast, wardrobe, room, chair and iconic chamfered navy truth meter. Generate four NEW shots. TOP LEFT: centered tabletop insert of the ALREADY DESIGNED dark navy little trapezoidal lie detector with one large circular amber analog gauge and two horizontal LED bars below. Show a blank amber gauge scale with small dark tick marks, ideally no painted needle so a needle can be animated on top, warm reflection in walnut, desk sits at center of portrait. Device occupies center middle of portrait with its front facing camera precisely. Calm background. TOP RIGHT: neutral macro story insert showing the same device at upper right and a visible thin BLACK sensor cable running from the table under to a small cyan light glowing on the frame of Hùng’s graphite chair, gray trouser leg and shoe just visible. Cinematic surface textures. BOTTOM LEFT: humorous reaction shot after a CARTOON puff: Hùng with slightly messy hair and light gray soot smudges on his cheeks and gray lapel, unharmed but frozen and comically surprised; Linh to his right laughing behind her clipboard, and defused meter in foreground. One light smoky haze curling behind them, no fire, no debris. BOTTOM RIGHT: FINAL close medium in dark navy and warm edge light, Minh in white with his round glasses looks into camera with a knowing grin left of center, clearly readable face. Hùng behind right brushing chalk smudge and thin vapor off his gray jacket. No captions or lettering."
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "duration_seconds": 3,
+      "keyframes": [
+        "visuals/A1.png"
+      ],
+      "voiceover": "Ghế phỏng vấn gắn máy phát hiện nói dối, bạn trụ được mấy câu?",
+      "on_screen_text": "GHẾ PHỎNG VẤN PHÁT HIỆN NÓI DỐI",
+      "prompt_en": "Vertical 9:16. Close 43mm centered on anxiety and the foreground truth meter. Show Minh in the white rolled-sleeve shirt on the test chair, sweat and reflections in his glasses, midnight navy behind with cyan-to-magenta sensor sweep. Swift, readable camera push. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Chair LED sweep and hook pulse."
+    },
+    {
+      "id": 2,
+      "start_seconds": 3,
+      "end_seconds": 6,
+      "duration_seconds": 3,
+      "keyframes": [
+        "visuals/A2.png"
+      ],
+      "voiceover": "Sếp Hùng cười khẩy: Công ty anh chỉ tuyển người nói thật.",
+      "on_screen_text": "“Chỉ tuyển người NÓI THẬT”",
+      "prompt_en": "Vertical 9:16. 50mm medium view across the walnut conference table. Hùng taps the navy truth meter and lets a knowing smirk surface; Linh sits next to him holding the kraft clipboard. Amber practicals, cool windows, and the chair cable intact. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Dry switch / confident setup."
+    },
+    {
+      "id": 3,
+      "start_seconds": 6,
+      "end_seconds": 9.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/A3.png"
+      ],
+      "voiceover": "Câu đầu: Em có sẵn sàng tăng ca vì đam mê không?",
+      "on_screen_text": "“Tăng ca vì ĐAM MÊ không?”",
+      "prompt_en": "Vertical 9:16. Shoulder-level 50mm reverse over Minh's white shoulder left, across the desk to Hùng leaning forward and scrutinizing him. Side-lit amber face, deep navy wall, moderate depth of field, gentle push into the question. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Hold through the word 'đam mê'."
+    },
+    {
+      "id": 4,
+      "start_seconds": 9.5,
+      "end_seconds": 12.5,
+      "duration_seconds": 3,
+      "keyframes": [
+        "visuals/A4.png"
+      ],
+      "voiceover": "Minh đáp liền: Dạ, em mê làm hơn mê ngủ!",
+      "on_screen_text": "“Em mê làm hơn MÊ NGỦ!”",
+      "prompt_en": "Vertical 9:16. 65mm close on Minh's too-confident grin and small raised fist above the rolled cuff. Same round glasses and black hair. Keep the lie detector indistinct, at rest and off-center until the next frame. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Bright quick reaction before the punch."
+    },
+    {
+      "id": 5,
+      "start_seconds": 12.5,
+      "end_seconds": 16,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B1.png",
+        "visuals/D1.png"
+      ],
+      "voiceover": "Còi hú, đèn đỏ bật. Ghế rung, Minh giật nảy!",
+      "on_screen_text": "CẢNH BÁO: NÓI DỐI!",
+      "prompt_en": "Vertical 9:16. Start with a closeup of the truth meter flaring in electric magenta (D1 detail) then hard cut to a jittering 38mm medium with Minh jolting in his chair, his messy hair and LED strips alive under magenta. Linh suppresses laughter in the background. Keep the violent beat purely harmless office slapstick. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Red buzzer at 12.50 plus chair vibration; animated jolt."
+    },
+    {
+      "id": 6,
+      "start_seconds": 16,
+      "end_seconds": 19.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B2.png"
+      ],
+      "voiceover": "Minh thú nhận: Tăng ca nếu tính lương gấp rưỡi ạ.",
+      "on_screen_text": "“Trả lương GẤP RƯỠI ạ!”",
+      "prompt_en": "Vertical 9:16. 48mm medium on Minh smoothing his hair with one hand and lifting his other palm to give an honest answer. His expression softens, same glasses and white shirt. A mint approval light from the console starts after the confession. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Green 'THẬT 100%' and ting at 19.00."
+    },
+    {
+      "id": 7,
+      "start_seconds": 19.5,
+      "end_seconds": 23,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B3.png"
+      ],
+      "voiceover": "Sếp hỏi tiếp: Sao em lại chọn công ty anh?",
+      "on_screen_text": "“Sao chọn công ty anh?”",
+      "prompt_en": "Vertical 9:16. 70mm serious close on Hùng, arms crossed in gray suit, one eyebrow lowered and look tracking Minh off left. Warm slatted backdrop and navy glass, measured dolly to hold the stare. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Minimal motion to let the question land."
+    },
+    {
+      "id": 8,
+      "start_seconds": 23,
+      "end_seconds": 26.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B4.png"
+      ],
+      "voiceover": "Minh đáp: Vì gần nhà, với hết tiền trọ rồi ạ.",
+      "on_screen_text": "“Gần nhà + HẾT TIỀN TRỌ ạ”",
+      "prompt_en": "Vertical 9:16. 42mm portrait medium with Minh hands clasped sincerely in the foreground, Linh nodding and writing on her clipboard to the side. Match the casting and room's table/window geography, allow a soft green reflection on the console. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Second green 'THẬT 100%' and ting at 26.00."
+    },
+    {
+      "id": 9,
+      "start_seconds": 26.5,
+      "end_seconds": 30,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C1.png"
+      ],
+      "voiceover": "Sếp vỗ bàn: Tuyệt! Anh thích người thẳng thắn.",
+      "on_screen_text": "ĐẬU PHỎNG VẤN?!",
+      "prompt_en": "Vertical 9:16. 40mm two-shot with Minh on image left and Hùng opposite over the walnut table. Hùng breaks into genuine loud laughter and reaches out, Minh's shoulders loosen in relief. Strong warm key, desk keeps the spatial anchor. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Table tap, then hard bed music cut at exactly 30.00."
+    },
+    {
+      "id": 10,
+      "start_seconds": 30,
+      "end_seconds": 33.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C2.png",
+        "visuals/D2.png"
+      ],
+      "voiceover": "Bỗng Minh đẩy kính, hỏi ngược lại một câu.",
+      "on_screen_text": "Minh hỏi ngược lại 1 CÂU…",
+      "prompt_en": "Vertical 9:16. 65mm cropped close-up of Minh raising his index finger to the rim of his glasses with a sly smile; transition to a detail insert of the console's visible cable plugged toward the caster of Hùng's matching chair. A slim specular glint crosses Minh’s glasses. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Glint and cable reveal, with room for the reverse question."
+    },
+    {
+      "id": 11,
+      "start_seconds": 33.5,
+      "end_seconds": 37.5,
+      "duration_seconds": 4,
+      "keyframes": [
+        "visuals/C3.png"
+      ],
+      "voiceover": "Công ty như gia đình, lương cực cao đúng không ạ?",
+      "on_screen_text": "“Công ty như GIA ĐÌNH, lương cực cao?”",
+      "prompt_en": "Vertical 9:16. Over Hùng's soft near shoulder, look across the table at Minh with arms crossed, gentle smile turning the tables. Linh opens her eyes wide behind the table, crisp reaction. Keep camera steady and accents restrained. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Let the loaded question read without bed music."
+    },
+    {
+      "id": 12,
+      "start_seconds": 37.5,
+      "end_seconds": 41,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C4.png",
+        "visuals/D1.png"
+      ],
+      "voiceover": "Sếp ưỡn ngực: Chắc chắn, anh chưa từng nói dối!",
+      "on_screen_text": "“Anh chưa từng NÓI DỐI!”",
+      "prompt_en": "Vertical 9:16. 70mm tight view Hùng confidently pats his gray lapel and lifts his chin; hard cut downward to the fictional gauge jumping to its upper limit. Maintain the same navy chamfered casing and LED accents, no printed gauge text. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Gauge insert kicks in near 39.72s; no build instructions."
+    },
+    {
+      "id": 13,
+      "start_seconds": 41,
+      "end_seconds": 45,
+      "duration_seconds": 4,
+      "keyframes": [
+        "visuals/D3.png",
+        "visuals/D1.png"
+      ],
+      "voiceover": "Cái máy hú điếc tai, bốc khói rồi nổ bùm!",
+      "on_screen_text": "QUÁ TẢI → NỔ BÙM!",
+      "prompt_en": "Vertical 9:16. Start on the existing truth meter at unmarked peak gauge with pulsing magenta, then a harmless cartoon puff of opaque white-gray vapor, comic flash and wide reaction. Hùng has mild powder soot on cheeks and suit in a stunned expression, Linh laughing with clipboard. No wounds, fire, sparks flying at people, or realism in the gag. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Scratch at 41.00, rising cartoon siren, smoky puff and pop, then reaction."
+    },
+    {
+      "id": 14,
+      "start_seconds": 45,
+      "end_seconds": 49,
+      "duration_seconds": 4,
+      "keyframes": [
+        "visuals/D4.png"
+      ],
+      "voiceover": "Được hỏi sếp một câu trước máy này, bạn hỏi gì?",
+      "on_screen_text": "Bạn sẽ HỎI SẾP câu gì?",
+      "prompt_en": "Vertical 9:16. 45mm medium portrait centered on Minh in white mischievously looking straight at camera. Hùng softly behind loosens his gray lapel and brushes off lingering wisps, same dark office and corridor layout. Warm gold edge light and faint magenta echo. Keep the cast and props consistent with the approved reference frames. No generated type or third-party branding.",
+      "cues": "Gold-and-white CTA holds through the end."
+    }
+  ],
+  "script_revision_commit": "dddc782"
+}

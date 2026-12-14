@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local-only deprecated Google Flow runbook (dropped in favor of local 0-cost claymation)
+briefs/flow-studio-runbook.md
+
+# Heavy regenerable render outputs, raw WAV mixes, intermediate clips & revision archives
+production/*/audio/
+production/*/clips/
+production/*/revisions/
+production/*/*.mp4
+production/*/*.wav

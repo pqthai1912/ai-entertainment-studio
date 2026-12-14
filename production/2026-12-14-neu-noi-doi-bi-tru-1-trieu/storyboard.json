@@ -1,0 +1,251 @@
+{
+  "title": "Nếu mỗi lần nói dối bị trừ 1 triệu đồng?",
+  "approved_script": "scripts/2026-12-14-neu-noi-doi-bi-tru-1-trieu.md",
+  "episode": "01",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_seconds": 49,
+  "aspect_ratio": "9:16",
+  "visual_style": "Original stylized cinematic 3D animation for a Vietnamese short-form audience, appealing sculpted expressions, tactile Saigon interiors, subtle filmic contrast. Midnight Navy #0F172A base, Amber Gold #F59E0B cues, Electric Magenta #EC4899 twist; white accessible type. No third-party bank graphics, on-image generated lettering, commercial branding, costume drift or duplicate characters.",
+  "continuity": {
+    "Minh": "25-year-old Vietnamese man, warm medium skin, youthful triangular face with rounded chin, short messy black hair swept toward his right, brown eyes, thin round dark-metal glasses, navy hoodie with white drawstrings, tan trousers, charcoal phone. Glasses sit low only at the reaction beat.",
+    "Hung": "Sếp Hùng, stern middle-aged Vietnamese man, broad angular face, thick straight eyebrows, neat side-parted black hair touched with gray at temples, gray suit and white open-collar shirt, no glasses.",
+    "Linh": "Vietnamese coworker age 24, warm tan skin, large brown eyes, asymmetrical chin-length black bob with uneven bangs, cream cardigan over pale sage top.",
+    "bedroom": "Same modern Vietnamese rented room with wood-slat headboard, oatmeal duvet, rust cushion, blue-green curtain and compact bedside clock. Morning gold to amber evening to midnight navy and magenta.",
+    "office": "Modern Ho Chi Minh City office with glass entrance, oak partitions, warm blond pantry shelving and an adjacent glass-fronted exterior."
+  },
+  "generation": {
+    "image_provider": "OpenAI ImageGen, 4-panel reference sheets",
+    "edition": "Limited-motion compositing using camera drift, projected overlays, cutaway and original animated inserts.",
+    "voice": "VieNeu-TTS v3 Turbo (ONNX), Hải Đăng preset; speech generated per scene then fitted to its timing.",
+    "mix_target": "−14 LUFS integrated, true peak ≤ −1 dBTP; original score cuts at 38s.",
+    "safe_subtitles": {
+      "top_min_px": 220,
+      "bottom_min_px": 320,
+      "right_min_px": 140
+    },
+    "visual_sheet_prompts": {
+      "sheet_a": "Production storyboard sheet for a single original stylized 3D cinematic Vietnamese animated short. Render one VERTICAL 9:16 image containing EXACTLY FOUR rectangular cinematic panels in a precise 2 columns x 2 rows grid; the seam is exactly at x=50% and y=50%. Each cell is itself a full-height portrait 9:16 frame, edge to edge; no separators, no grid borders, no margins, no annotations, no captions. The four panels will be digitally cropped into four independent shots. Match the EXACT same main character in all four: Minh, Vietnamese man age 25 with light warm medium skin, a slightly triangular youthful face and rounded chin, warm brown eyes, short messy black asymmetrical hair swept up towards his right, thin round dark metal glasses, navy blue pullover hoodie with white drawstrings, tan trousers when visible. Stylized 3D feature-animation look, appealing expressive face sculpting, warm lived-in contemporary Saigon rented room, precision rendering and subtle filmic depth. Same small room contains pale warm walls, one wood-slat headboard, oatmeal duvet, burnt-orange cushion, blue-green curtains and a dark smartphone in a slim charcoal case. Keep eyes and major acting beats within the upper 65% of each upright panel, leaving the lower 20% quieter for subtitles. Top left = dramatic extreme close-up of his widened eyes directly looking at the suddenly glowing phone partially visible BELOW his chin, reflected electric-magenta light on glasses, midnight navy background. Top right = 35mm eye-level medium shot in that room at early dawn, Minh startled sitting upright in bed, looking down at a golden glowing smartphone with his hood down, bedding shadows and warm light filtering sideways through the curtains. Bottom left = medium three-quarter shot of the same Minh sprawled on the same bed toward evening, arms folded, satisfied cheeky grin, warm practical bedside lamp and orange cushion. Bottom right = side-profile close-up framed to show Minh lying on the same bed in the dark using the phone, cool blue phone light softly illuminating his nose and glasses, a small dark digital alarm clock with blank face to the right, room in midnight navy. Retain the exact same identity, clothing, room furniture, and 3D style in all four frames. All screen content must be blank or indistinct. No readable text, watermarks, or logos.",
+      "sheet_b": "New original production storyboard sheet for the same stylized 3D Vietnamese animated short. Reference image only establishes the EXACT main character Minh and art direction: same youthful Vietnamese face, messy swept black hair, thin round dark metal glasses, navy hoodie with white drawstrings, tan trousers, charcoal smartphone. Keep this identity precisely, while producing NEW shots. Exactly four NEW portrait panels in a perfect 2 columns x 2 rows grid, shared seams precisely x=50% and y=50%, no spacing or lines or padding; each cell a separately composed vertical 9:16 shot. Reserve lower 20% for subtitle overlays and protect key faces/actions in the central 75% of each frame width, since the panels will be cropped and slightly reframed as full-screen portrait frames. Lighting and shot language from a polished expressive stylized 3D cinematic animated film. No captions, readable text, legible screen graphics, watermarks, or borders. BRIGHT CONTEMPORARY VIETNAMESE OFFICE sequence. Sếp Hùng is the SAME character in both his images: stern middle-aged Vietnamese man, broad angular face, warm medium skin, thick straight eyebrows, neatly side-parted short black hair graying slightly at temples, charcoal gray suit jacket, open-collar white shirt. No glasses. TOP LEFT: energetic low-angle wide shot of Minh rushing through glass office door, shoulders in motion, simple round analog clock visible at upper right behind him (hands 9:20), quartz daylight, glass reflections, stylized modern Saigon coworking space. TOP RIGHT: intimidating medium shot of Hùng standing front center, arms crossed and one eyebrow raised, looking down and slightly toward left of camera at Minh, with modern desk and warm wood glass partitions behind. BOTTOM LEFT: tight portrait close-up of Minh sweating and starting an excuse, eyes darting and shoulders tense, cool diffuse glass backdrop, ample clear space at upper right for an animated traffic thought bubble. BOTTOM RIGHT: real two-shot with both faces within inner 75% of portrait composition, Minh on left scratching back of head, sheepish expression, Hùng on right arrested mid-reaction, eyes and mouth rounded in surprise, recognizable same clothes and office set. Avoid duplicating gestures.",
+      "sheet_c": "New original production storyboard sheet for the same stylized 3D Vietnamese animated short. Reference image only establishes the EXACT main character Minh and art direction: same youthful Vietnamese face, messy swept black hair, thin round dark metal glasses, navy hoodie with white drawstrings, tan trousers, charcoal smartphone. Keep this identity precisely, while producing NEW shots. Exactly four NEW portrait panels in a perfect 2 columns x 2 rows grid, shared seams precisely x=50% and y=50%, no spacing or lines or padding; each cell a separately composed vertical 9:16 shot. Reserve lower 20% for subtitle overlays and protect key faces/actions in the central 75% of each frame width, since the panels will be cropped and slightly reframed as full-screen portrait frames. Lighting and shot language from a polished expressive stylized 3D cinematic animated film. No captions, readable text, legible screen graphics, watermarks, or borders. PANTRY / EXTERIOR / ENDING sequence. Linh is the EXACT SAME character in both her first two shots: Vietnamese woman 24, warm tan skin, large brown eyes, chin-length black bob with intentionally uneven short bangs, cream cardigan over pale sage top. TOP LEFT: medium solo shot of Linh turning her head as she proudly shows her new haircut, animated open smile, light from the left, in a modern Vietnamese office pantry with blond wood shelves, fruit bowl and coffee mugs. TOP RIGHT: close-up of Minh forced smile and awkward thumbs up clearly visible beside chin, one bead of sweat, SAME Linh in the background on right giving him a skeptical sideways look, warm pantry afternoon daylight. BOTTOM LEFT: wide late afternoon establishing shot, same Minh walking out of a sleek glass office in Ho Chi Minh City, golden hour rim light, lifting a phone with soft mint green illumination and relieved small smile, city depth and office entrance behind him. BOTTOM RIGHT: final studio-style medium shot of the same Minh looking straight into camera with a dry, resigned half-smile, holding a small brown bifold wallet upside down OPEN in a clear silhouette just below chest height, space to the left of wallet for a tiny escaping moth to be composited, dark cinematic midnight navy background with restrained amber rim and a faint warm spotlight.",
+      "sheet_d": "New original production storyboard sheet for the same stylized 3D Vietnamese animated short. Reference image only establishes the EXACT main character Minh and art direction: same youthful Vietnamese face, messy swept black hair, thin round dark metal glasses, navy hoodie with white drawstrings, tan trousers, charcoal smartphone. Keep this identity precisely, while producing NEW shots. Exactly four NEW portrait panels in a perfect 2 columns x 2 rows grid, shared seams precisely x=50% and y=50%, no spacing or lines or padding; each cell a separately composed vertical 9:16 shot. Reserve lower 20% for subtitle overlays and protect key faces/actions in the central 75% of each frame width, since the panels will be cropped and slightly reframed as full-screen portrait frames. Lighting and shot language from a polished expressive stylized 3D cinematic animated film. No captions, readable text, legible screen graphics, watermarks, or borders. TWIST sequence, same rented Saigon bedroom from reference with warm wooden slat headboard, blue-green curtain and oatmeal duvet, now at 23:00, low blue midnight light. TOP LEFT: head-and-shoulders close-up of Minh lying with his head on the pillow, a faintly smug grin speaking casually to an empty room, same glasses still correctly fitted, holding phone below face; the up-light just begins to go pink. TOP RIGHT: extreme detail insert of same charcoal smartphone from over Minh's tan hand, upright portrait screen face almost straight-on, taking up central third of cell, sharply readable shape, with screen uniformly blank dark navy so typography and animated balances can be composited directly, messy bedding behind. BOTTOM LEFT: stronger front three-quarter close-up, Minh suddenly horrified, eyebrows up, mouth hanging open, glasses slipped low onto his nose, bright but realistic electric-magenta reflection from the phone. BOTTOM RIGHT: tiny warm ivory moth on the upper lip of a worn brown bifold wallet, shallow depth of field, dark midnight navy background, stylized 3D texture, prop insert.",
+      "scene_05_clean_plate": "Edit this portrait 3D animation story frame. Remove ONLY the traffic thought bubble, including the white outline and the two smaller white connecting circles in the upper right, revealing the same blurred glass office windows with cool blue-gray daylight behind it. Preserve the exact original character identity and geometry, face expression looking nervously upward, sweat, glasses, black hair shape, navy hoodie, hand gesture and placement, the camera, framing, and the rest of the composition. Exact same aspect and crop. No new objects, no labels. This clean plate is needed to animate the thought bubble separately."
+    },
+    "sheet_panel_order": {
+      "A": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "B": [
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "C": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "D": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    },
+    "selected_voice_preset": "Hải Đăng",
+    "score_and_sfx": "Original procedural music and effects created for this episode. Three one-million debit cues and a final zero balance."
+  },
+  "shots": [
+    {
+      "id": 1,
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "duration_seconds": 3,
+      "keyframes": [
+        "visuals/A1.png"
+      ],
+      "voiceover": "Nếu mỗi câu nói dối trừ ngay một triệu, bạn còn bao nhiêu tiền?",
+      "on_screen_text": "NÓI DỐI = −1.000.000đ",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Midnight navy bedroom. Extreme frontal close-up on Minh's wide brown eyes and thin round glasses. A charcoal phone under his chin throws an electric-magenta pulse into both lenses. Keep pupils above midframe; slow push directly toward the eyes, then let the debit sting hang. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Magenta pulse; fast debit pop"
+    },
+    {
+      "id": 2,
+      "start_seconds": 3,
+      "end_seconds": 6,
+      "duration_seconds": 3,
+      "keyframes": [
+        "visuals/A2.png"
+      ],
+      "voiceover": "Sáng nay, luật điên rồ đó vừa rơi trúng Minh.",
+      "on_screen_text": "LUẬT MỚI HÔM NAY",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Warm sunrise through blue-green curtains. A 35mm bed-height medium portrait of Minh suddenly upright in his navy hoodie, oatmeal duvet in the foreground, amber phone light on his chin. Keep the wooden headboard, rust cushion and same phone. Ease upward with his startle; overlay the rule where bedding is quiet. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Soft whoosh; gold rule badge"
+    },
+    {
+      "id": 3,
+      "start_seconds": 6,
+      "end_seconds": 9.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B1.png"
+      ],
+      "voiceover": "Chín giờ hai mươi, Minh mới lò dò tới công ty.",
+      "on_screen_text": "09:20 — ĐI MUỘN",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Low-angle wide 26mm portrait at the glass entrance to a contemporary Saigon office. Minh rushes past the door in his navy hoodie and tan trousers, morning quartz daylight across glass and oak. Tilt up just enough to include the analog clock; overlaid time establishes 09:20. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Brisk cut and office time"
+    },
+    {
+      "id": 4,
+      "start_seconds": 9.5,
+      "end_seconds": 13,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B2.png"
+      ],
+      "voiceover": "Sếp Hùng khoanh tay hỏi: Sao hôm nay đi muộn?",
+      "on_screen_text": "“Sao hôm nay đi muộn?”",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Medium 50mm portrait across a modern Vietnamese office desk. Hùng, arms crossed in charcoal suit, raises one eyebrow and looks down toward Minh just off camera left. Soft neutral window key, warm wood partition, slight measured inward creep. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Hold on Hùng’s question"
+    },
+    {
+      "id": 5,
+      "start_seconds": 13,
+      "end_seconds": 17,
+      "duration_seconds": 4,
+      "keyframes": [
+        "visuals/B3.png"
+      ],
+      "voiceover": "Định bảo kẹt xe, nhưng nhớ tới một triệu, Minh nuốt ngược lại.",
+      "on_screen_text": "Định bảo KẸT XE…",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Tight 75mm close-up of Minh lit by cool glass daylight; tense mouth and visible sweat at his temple. He glances up toward a graphic thought bubble with traffic; the bubble collapses into an amber near-miss label reading \"Suýt mất 1 triệu\" at the scratch. Establish that he catches the excuse before saying it. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Record scratch; traffic thought bubble; amber near-miss label after the bubble bursts",
+      "after_thought_text": "Suýt mất 1 triệu"
+    },
+    {
+      "id": 6,
+      "start_seconds": 17,
+      "end_seconds": 20.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/B4.png"
+      ],
+      "voiceover": "Em... tối qua cày phim tới ba giờ sáng ạ.",
+      "on_screen_text": "“Cày phim tới 3h sáng ạ”",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Eye-level 38mm two-shot in same office. Minh left, scratching the back of his head and giving an apologetic grin. Hùng right in the same gray suit, eyes wide and mouth rounded. Favor faces above the safe text and let a green zero-debit check land after the confession. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Green 0đ check around 20s"
+    },
+    {
+      "id": 7,
+      "start_seconds": 20.5,
+      "end_seconds": 24,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C1.png"
+      ],
+      "voiceover": "Giờ trưa, Linh khoe tóc mới: Cậu thấy đẹp không?",
+      "on_screen_text": "“Tóc mới đẹp không?”",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Medium 48mm portrait of Linh proudly turning her chin to show her uneven black bob. Warm light through pantry window, blond shelving and coffee mugs anchor location. Keep her cream cardigan and pale sage top. Gentle lateral drift through the reveal. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Warm pantry cut"
+    },
+    {
+      "id": 8,
+      "start_seconds": 24,
+      "end_seconds": 27.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C2.png"
+      ],
+      "voiceover": "Minh cắn răng đáp: Trông rất có... cá tính!",
+      "on_screen_text": "“Rất có… CÁ TÍNH!”",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Shallow-focus 62mm two-depth close-up: Minh foreground with rigid thumbs-up and forced smile; Linh behind him to the right giving a skeptical look. Same pantry and wardrobe. Hold the hesitation, allow a subtle push on 'cá tính', then flash the green check. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Green check near 27s"
+    },
+    {
+      "id": 9,
+      "start_seconds": 27.5,
+      "end_seconds": 31,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C3.png"
+      ],
+      "voiceover": "Tám tiếng trôi qua, Minh chưa mất một xu.",
+      "on_screen_text": "8 TIẾNG: 0đ BỊ TRỪ",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. 35mm wide evening portrait outside the same glass office in Ho Chi Minh City. Minh walks out holding his softly mint-lit phone, relieved grin in warm gold rim light. Show the office entrance and street depth. Gently pull out; keep the untouched balance legible. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Mint 0đ badge"
+    },
+    {
+      "id": 10,
+      "start_seconds": 31,
+      "end_seconds": 34.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/A3.png"
+      ],
+      "voiceover": "Cậu cười khẩy, hóa ra sống thật cũng dễ.",
+      "on_screen_text": "Sống thật cũng dễ mà!",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. 50mm medium three-quarter view of the same rented room. Warm amber bedside lamp reveals Minh lounging on his bed, arms folded and an overconfident grin, roast-orange cushion behind. Slow diagonal camera drift so the emotional beat reads clearly. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Last light pizzicato phrases"
+    },
+    {
+      "id": 11,
+      "start_seconds": 34.5,
+      "end_seconds": 38,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/A4.png"
+      ],
+      "voiceover": "Mười một giờ đêm, Minh buột miệng một câu cực quen.",
+      "on_screen_text": "23:00 — Một câu cực quen…",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Tight 70mm side profile. Minh scrolls lying on his bed in a dark navy room, only phone blue on his face and glasses. Keep the phone and room continuous. Show a separate 23:00 clock indicator, gently push in, music cuts by 38s. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "23:00 clock; music stops at 38s"
+    },
+    {
+      "id": 12,
+      "start_seconds": 38,
+      "end_seconds": 42,
+      "duration_seconds": 4,
+      "keyframes": [
+        "visuals/D1.png"
+      ],
+      "voiceover": "Lướt nốt năm phút rồi ngủ sớm, mai bắt đầu giảm cân!",
+      "on_screen_text": "“Lướt 5 phút rồi ngủ, mai giảm cân!”",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. 55mm close-up from pillow height, Minh delivers his familiar excuse with an unbothered smile. Phone glow shifts from cool to magenta as the last words land. A restrained scratch punctuates the reversal; stay on Minh until the first debit prepares the insert. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Magenta escalation; scratch at 41s"
+    },
+    {
+      "id": 13,
+      "start_seconds": 42,
+      "end_seconds": 45.5,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/D2.png",
+        "visuals/D3.png"
+      ],
+      "voiceover": "Chưa đầy ba giây, tài khoản Minh bốc hơi sạch bách.",
+      "on_screen_text": "−3.000.000đ · SỐ DƯ: 0đ",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. First a macro of the upright charcoal phone in Minh's hand with fast three distinct debit notifications of one million each. Clearly show the resulting zero balance; use original screen graphic, no bank marks. Then hard cut to 68mm reaction: Minh's jaw drops and the round glasses slide down his nose, same midnight bedroom magenta lighting. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Three debits; cut to shock at ~44.2s"
+    },
+    {
+      "id": 14,
+      "start_seconds": 45.5,
+      "end_seconds": 49,
+      "duration_seconds": 3.5,
+      "keyframes": [
+        "visuals/C4.png",
+        "visuals/D4.png"
+      ],
+      "voiceover": "Còn bạn, hôm nay bạn mất bao nhiêu triệu rồi?",
+      "on_screen_text": "Hôm nay bạn mất BAO NHIÊU TRIỆU?",
+      "prompt_en": "Vertical 9:16. Preserve exact character, wardrobe, room, phone and lighting continuity from the production reference. Centered 48mm medium portrait. Minh breaks the fourth wall in dark navy with amber rim and holds a small open brown wallet upside down. A tiny ivory moth escapes with fluttering wings. Frame enough room for the wallet and flying moth, and finish on the CTA with steady eye contact. Clean negative space above the subtitle band, with readable gestures and no lettering in the source image.",
+      "cues": "Flutter plus CTA hold"
+    }
+  ]
+}

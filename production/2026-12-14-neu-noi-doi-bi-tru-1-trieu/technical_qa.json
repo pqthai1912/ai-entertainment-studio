@@ -1,0 +1,104 @@
+{
+  "duration_seconds": 49.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": "30/1",
+  "frames": 1470,
+  "subtitle_cues": 14,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_hz": 48000,
+  "av_duration_difference_seconds": 0.0,
+  "integrated_lufs": -14.12,
+  "true_peak_dbtp": -1.03,
+  "black_frames_at_98_percent": 0,
+  "decode_errors": false,
+  "file_bytes": 14116249,
+  "sha256": "d826c111e7cd887c84a691d5a6a1f11984e7cf973f96cee147f7bb0f8194c617",
+  "subtitles_match_script": true,
+  "music_zero_from_seconds": 38.0,
+  "max_audio_mux_offset_ms": 0.0,
+  "per_shot_audio_mux_alignment": [
+    {
+      "shot": 1,
+      "audio_offset_ms": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "shot": 2,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99939
+    },
+    {
+      "shot": 3,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99995
+    },
+    {
+      "shot": 4,
+      "audio_offset_ms": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "shot": 5,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99952
+    },
+    {
+      "shot": 6,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99996
+    },
+    {
+      "shot": 7,
+      "audio_offset_ms": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "shot": 8,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99967
+    },
+    {
+      "shot": 9,
+      "audio_offset_ms": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "shot": 10,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99995
+    },
+    {
+      "shot": 11,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99999
+    },
+    {
+      "shot": 12,
+      "audio_offset_ms": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "shot": 13,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.9999
+    },
+    {
+      "shot": 14,
+      "audio_offset_ms": 0.0,
+      "correlation": 0.99997
+    }
+  ],
+  "revision": 2,
+  "change": {
+    "scene": 5,
+    "from": "−1.000.000đ",
+    "to": "Suýt mất 1 triệu",
+    "v1_sha256": "4d22235af6341755ed32d4374d4ff1a8713aa83ad1a353185e198838a88c45cb",
+    "verified_unchanged_video_packets": 1350,
+    "verified_identical_audio_packets": 2298
+  }
+}

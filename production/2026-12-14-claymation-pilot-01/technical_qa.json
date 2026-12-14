@@ -1,0 +1,227 @@
+{
+  "duration_seconds": 54,
+  "width": 1080,
+  "height": 1920,
+  "encoded_frames": 1296,
+  "motion_fps": 12,
+  "unique_source_slots": 648,
+  "export_fps": 24,
+  "video_codec": "H.264",
+  "audio_codec": "AAC stereo 48 kHz",
+  "decode_errors": false,
+  "black_frames": 0,
+  "subtitle_cues": 17,
+  "caption_center_x": 540,
+  "subtitle_max_width": 736,
+  "text_bottom_max": 1432,
+  "min_aac_to_pcm_speech_correlation": 0.99962,
+  "lufs_i": -13.79,
+  "dbtp": -1.46,
+  "sha256": "8388e937c10ffae2659de5ae2e85ab12849a76a2408ae06e4bea7fb784451f59",
+  "bgm_relative_rms_db": -22.0,
+  "bgm_fade_seconds": [
+    41.85,
+    42
+  ],
+  "asset_files": [
+    "bgm_sly_bassoon_deadpan.mp3",
+    "sfx_cafe_glass_clink.mp3",
+    "sfx_cat_hiss_judge.mp3",
+    "sfx_cat_mew_short.mp3",
+    "sfx_cat_purr_cozy.mp3",
+    "sfx_comedy_fail_trombone.mp3",
+    "sfx_comedy_pizzicato_drop.mp3",
+    "sfx_comedy_rimshot.mp3",
+    "sfx_office_chat_ping.mp3",
+    "sfx_office_keyboard_tap.mp3",
+    "sfx_pop_cork.mp3",
+    "sfx_transition_whoosh_soft.mp3"
+  ],
+  "revision": 5,
+  "source_audio": "revisions/v5/audio/mix.wav",
+  "dialogue_only_subtitles": true,
+  "pizzicato_placed": 39.57,
+  "pizzicato_gap_ms": 205.0,
+  "decoded_pair_mean_luma_delta": 0.2366,
+  "decoded_between_pair_mean_luma_delta": 1.7882,
+  "srt_text_matches_timing": true,
+  "subtitle_margin_difference_px": 0,
+  "blink_sequences_in_final": [
+    {
+      "scene": 1,
+      "plate": "O1",
+      "character": "Minh",
+      "sample_times": [
+        0.8333,
+        0.9167,
+        1.0,
+        1.0833,
+        1.1667
+      ],
+      "closed_vs_open_mae": 5.832,
+      "reopened_vs_open_mae": 3.193
+    },
+    {
+      "scene": 4,
+      "plate": "A1",
+      "character": "Mỡ",
+      "sample_times": [
+        21.9167,
+        22.0,
+        22.0833,
+        22.1667,
+        22.25
+      ],
+      "closed_vs_open_mae": 6.161,
+      "reopened_vs_open_mae": 2.564
+    },
+    {
+      "scene": 6,
+      "plate": "B3",
+      "character": "Minh",
+      "sample_times": [
+        38.0833,
+        38.1667,
+        38.25,
+        38.3333,
+        38.4167
+      ],
+      "closed_vs_open_mae": 9.356,
+      "reopened_vs_open_mae": 2.187
+    },
+    {
+      "scene": 7,
+      "plate": "A3",
+      "character": "Mỡ",
+      "sample_times": [
+        43.25,
+        43.3333,
+        43.4167,
+        43.5,
+        43.5833
+      ],
+      "closed_vs_open_mae": 9.169,
+      "reopened_vs_open_mae": 3.217
+    }
+  ],
+  "blink_events": 25,
+  "v2_source_sha256": "c75ac27806ce7ff50ac7415571643231ec34b269b64a92274e624e791a8d135b",
+  "picture_bitstream_hash_v2_and_v3": "0,v,SHA256=5d7a62a71b2e7eb5a4fc4c4643afc87b77f00dd5e415e21b52b6d51267654f7d",
+  "subtitles_sha256": "b1961a863a69a753214fec318b5a9a21496a116881d06b2204a6e9b8cb0fd57a",
+  "rimshot_at_seconds": 48.2,
+  "rimshot_after_voice_seconds": 0.829,
+  "mo_voice": {
+    "model": "VOICEVOX CORE 0.16.4 with voicevox_vvm 0.16.4 (9.vvm)",
+    "voice": "白上虎太郎 (Shirakami Kotarou)",
+    "credit": "VOICEVOX:白上虎太郎",
+    "language": "ja-JP",
+    "lines": [
+      {
+        "cue": 15,
+        "spoken": "給料は五分しか持たない、にゃー。",
+        "input": "給料はごふんしか持たない、にゃー。",
+        "style": 12,
+        "speed": 1.04,
+        "intonation": 1.26,
+        "ending_pitch": [
+          0.13,
+          -0.03
+        ],
+        "pause": 0.085,
+        "separate_ending_style": 32,
+        "separate_ending_kana": "ニャ'ア？",
+        "voicevox_kana": "キュ'ウリョオワ/ゴフンシ'カ/モタ'ナイ、ニャ'ア",
+        "adapted_speed": 1.1056588521879036,
+        "source_duration": 1.7337916666666666,
+        "ending_consonant": "ny",
+        "speech_start": 42.72,
+        "speech_end": 44.45379166666667,
+        "subtitle_end": 44.620000000000005,
+        "vietsub": "Lương về sống được năm phút.",
+        "tempo_filter": 1.0
+      },
+      {
+        "cue": 16,
+        "spoken": "でも、五分の会議は夜まで続く、にゃー。",
+        "input": "でも、ごふんの会議は夜まで続く、にゃー。",
+        "style": 12,
+        "speed": 1.04,
+        "intonation": 1.31,
+        "ending_pitch": [
+          0.16,
+          -0.11
+        ],
+        "pause": 0.077,
+        "voicevox_kana": "デ'モ、ゴフンノ'/カ'イギワ/ヨ'ルマデ/ツズク'、ニャ'ア",
+        "adapted_speed": 1.1780699582267846,
+        "source_duration": 2.538666666666667,
+        "ending_consonant": "ny",
+        "speech_start": 44.85,
+        "speech_end": 47.37070833333333,
+        "subtitle_end": 47.550000000000004,
+        "vietsub": "Còn họp năm phút thì kéo dài tới tối.",
+        "tempo_filter": 1.0
+      },
+      {
+        "cue": 17,
+        "spoken": "今月、あんたの給料は何分持った、にゃー？",
+        "input": "今月、あんたの給料はなんぷん持った、にゃー？",
+        "style": 32,
+        "speed": 1.03,
+        "intonation": 1.24,
+        "ending_pitch": [
+          0.05,
+          0.21
+        ],
+        "pause": 0.075,
+        "voicevox_kana": "コンゲツ'、ア'ンタノ/キュ'ウリョオワ/ナ'ン/プ'ン/モ'ッタ、ニャ'ア？",
+        "adapted_speed": 1.1456948146610346,
+        "source_duration": 2.688,
+        "ending_consonant": "ny",
+        "speech_start": 50.03,
+        "speech_end": 52.709854166666666,
+        "subtitle_end": 52.900000000000006,
+        "vietsub": "Tháng này, lương bạn trụ được mấy phút?",
+        "tempo_filter": 1.0
+      }
+    ],
+    "sigh": {
+      "input": "ふぅ…",
+      "style": 33,
+      "after_cue": 15,
+      "before_cue": 16,
+      "peak_dbfs": -21.5,
+      "file": "mo-sigh-source.wav",
+      "voicevox_kana": "フ'ウ",
+      "source_duration": 0.352,
+      "start": 44.48379166666667,
+      "end": 44.80235416666667,
+      "tempo_filter": 1.0959,
+      "background_rms_dbfs": -160.0
+    }
+  },
+  "direct_listening_verified": false,
+  "v3_source_sha256": "f81e988834d4df72cadcc34f8c46d2b84d7c00527bd3aa67af4b3fc9ee9871a6",
+  "picture_bitstream_hash_v3_and_v4": "0,v,SHA256=5d7a62a71b2e7eb5a4fc4c4643afc87b77f00dd5e415e21b52b6d51267654f7d",
+  "v4_source_sha256": "467b21a89e124db12e770f519300690e13ba2a19359de3173ff38b3dc0c13832",
+  "picture_bitstream_hash_v4_and_v5": "0,v,SHA256=5d7a62a71b2e7eb5a4fc4c4643afc87b77f00dd5e415e21b52b6d51267654f7d",
+  "pcm_equal_outside_mo_cues_and_sigh": true,
+  "automated_speech_check": {
+    "model": "faster-whisper-small",
+    "source_sha256": "8388e937c10ffae2659de5ae2e85ab12849a76a2408ae06e4bea7fb784451f59",
+    "cues": [
+      {
+        "cue": 15,
+        "mp4_transcript": "重量は5分しか持たないニャッ"
+      },
+      {
+        "cue": 16,
+        "mp4_transcript": "でも、五分の会議は夜まで続く、ニャー"
+      },
+      {
+        "cue": 17,
+        "mp4_transcript": "こんにゃつ、あんたの給料は何分持った?にゃー"
+      }
+    ]
+  }
+}

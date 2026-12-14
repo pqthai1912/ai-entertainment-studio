@@ -1,0 +1,318 @@
+{
+  "title": "Lương 5 phút, họp 5 phút",
+  "script": "scripts/2026-12-14-claymation-pilot-01.md",
+  "script_commit": "097c847",
+  "duration": 54,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "motion_fps": 12,
+  "delivery_fps": 24,
+  "style_prefix": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama,",
+  "style_suffix": "visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+  "visual_lock": {
+    "Minh": "quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows",
+    "Mỡ": "chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers"
+  },
+  "bgm": "bgm_sly_bassoon_deadpan.mp3",
+  "bgm_relative_rms_db": -22,
+  "bgm_fade_seconds": [
+    41.85,
+    42.0
+  ],
+  "subtitle_max_width": 752,
+  "subtitle_center_x": 540,
+  "subtitle_bottom": 1440,
+  "voice_presets": {
+    "Minh": "Hải Đăng",
+    "Mỡ": "Đức Trí"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 3,
+      "speaker": "Minh",
+      "voiceover": "Lương tháng mười hai vừa về. Năm phút sau, ví mình trống trơn.",
+      "plates": [
+        "O1"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. 85mm desk-side close-up, Minh deadpan stares at his clay phone by a mustard sticky note. His round frames and blue badge are prominent, monitor sticky notes in shallow focus. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 0.2,
+          "file": "sfx_office_chat_ping.mp3",
+          "duration": 1,
+          "gain": 0.38,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion"
+    },
+    {
+      "id": 2,
+      "start": 3,
+      "end": 11,
+      "speaker": "Minh",
+      "voiceover": "Chín giờ sáng, điện thoại báo ting. Mình thấy đời bỗng đẹp lạ thường. Mình định chiều nay tự thưởng một bữa thật ngon.",
+      "plates": [
+        "O2"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. 50mm desk-side medium flashback, same puppet, coffee mug, cream clay monitor and yellow notes. He beams and types at a clay keyboard, both hands on keys. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 4,
+          "file": "sfx_office_keyboard_tap.mp3",
+          "duration": 1.05,
+          "gain": 0.76,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion"
+    },
+    {
+      "id": 3,
+      "start": 11,
+      "end": 19,
+      "speaker": "Minh",
+      "voiceover": "Nhưng tiền trọ gọi tên. Tiền điện, tiền mạng, tiền trả góp xếp hàng chờ sẵn. Đúng chín giờ năm phút, tài khoản còn vừa đủ ly cà phê.",
+      "plates": [
+        "O3",
+        "O4"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Macro insert of sticky notes accumulating across the desk monitor, then hard cut to a tight slumped Minh with fully drooping eyebrows. Leave room on the monitor for distinct editorial bill labels. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 11.5,
+          "file": "sfx_pop_cork.mp3",
+          "duration": 1,
+          "gain": 0.42,
+          "pitch_percent": 0
+        },
+        {
+          "at_seconds": 13,
+          "file": "sfx_pop_cork.mp3",
+          "duration": 1,
+          "gain": 0.42,
+          "pitch_percent": 3
+        },
+        {
+          "at_seconds": 16.5,
+          "file": "sfx_comedy_fail_trombone.mp3",
+          "duration": 1.5,
+          "gain": 0.38,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion"
+    },
+    {
+      "id": 4,
+      "start": 19,
+      "end": 27,
+      "speaker": "Minh",
+      "voiceover": "Mình ra vỉa hè ngồi với Mỡ. Tự nhủ, ít tiền thì sống tối giản cho nhẹ đầu.",
+      "plates": [
+        "A1"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. 35mm sidewalk café establishing portrait, seated Minh lowering a milk coffee glass on the red table, orange Mỡ on blue seat. Warm mustard wall and small handmade sign. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 19,
+          "file": "sfx_transition_whoosh_soft.mp3",
+          "duration": 0.85,
+          "gain": 0.38,
+          "pitch_percent": 0
+        },
+        {
+          "at_seconds": 20.2,
+          "file": "sfx_cafe_glass_clink.mp3",
+          "duration": 1,
+          "gain": 0.38,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion"
+    },
+    {
+      "id": 5,
+      "start": 27,
+      "end": 35,
+      "speaker": "Minh",
+      "voiceover": "Tiền không mua được bình yên. Miễn là chiều nay không ai giục họp.",
+      "plates": [
+        "A2",
+        "B2"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. 50mm medium two-shot Minh takes a sip beside half-lidded Mỡ, then close insert of Mỡ's clay ear cocked and a tiny judgmental side glance. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 28,
+          "file": "sfx_cat_purr_cozy.mp3",
+          "duration": 1.8,
+          "gain": 0.29,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion"
+    },
+    {
+      "id": 6,
+      "start": 35,
+      "end": 42,
+      "speaker": "Minh",
+      "voiceover": "Vừa dứt lời, sếp nhắn tới. Minh ơi, vào họp nhanh năm phút chốt báo cáo nhé.",
+      "plates": [
+        "B1",
+        "B3"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. Close-up of the clay phone resting on red plastic stool, then punch in on Minh frozen with straw in mouth, round glasses and blue badge recognizable. Dark blank phone screen for post graphics. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 35.5,
+          "file": "sfx_office_chat_ping.mp3",
+          "duration": 0.9,
+          "gain": 0.4,
+          "pitch_percent": 4
+        },
+        {
+          "at_seconds": 39.57,
+          "file": "sfx_comedy_pizzicato_drop.mp3",
+          "duration": 1.55,
+          "gain": 0.36,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion"
+    },
+    {
+      "id": 7,
+      "start": 42,
+      "end": 49,
+      "speaker": "Mỡ",
+      "voiceover": "給料は五分しか持たない、にゃー。 でも、五分の会議は夜まで続く、にゃー。",
+      "plates": [
+        "A3"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. Telephoto reaction of Mỡ upright on blue seat looking sideways from the glass toward Minh. Hold almost still for the judgmental punchline; tiny sculpted eyelid pose change. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 42,
+          "file": "sfx_cat_hiss_judge.mp3",
+          "duration": 0.56,
+          "gain": 0.4,
+          "pitch_percent": 0
+        },
+        {
+          "at_seconds": 48.2,
+          "file": "sfx_comedy_rimshot.mp3",
+          "duration": 1,
+          "gain": 0.42,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion",
+      "vietsub": "Lương về sống được năm phút. Còn họp năm phút thì kéo dài tới tối.",
+      "voiceover_language": "ja-JP"
+    },
+    {
+      "id": 8,
+      "start": 49,
+      "end": 54,
+      "speaker": "Mỡ",
+      "voiceover": "今月、あんたの給料は何分持った、にゃー？",
+      "plates": [
+        "B4",
+        "A4"
+      ],
+      "prompt_en": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. Tight low-angle close-up of Mỡ looking directly toward lens, with Minh forehead down on red café table in background, blue badge and plasticine texture visible where plausible. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+      "sfx": [
+        {
+          "at_seconds": 49.5,
+          "file": "sfx_cat_mew_short.mp3",
+          "duration": 0.6,
+          "gain": 0.43,
+          "pitch_percent": 0
+        }
+      ],
+      "motion": "local_stop_motion",
+      "vietsub": "Tháng này, lương bạn trụ được mấy phút?",
+      "voiceover_language": "ja-JP"
+    }
+  ],
+  "imagegen_prompts": {
+    "A": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Exactly four separate complete portrait shots in a tight 2x2 grid, straight seam centered at x=50% and y=50%, no borders, no captions, no lettering. Each cell has independent portrait composition with essential acting inside middle 75% width and mostly above 70% height. Physical clay puppet faces, rough tool marks, pressed seams, paper grain, painted props and warm faded colors. Vietnamese city life, original characters, absolutely matte rather than glossy, no neon. Lock the same puppets and props across all panels. Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. Same small Saigon street coffee stall against mustard chipped plaster, skinny overhead utility cables, handmade rectangular blank kraft sign mounted high in back, small red plastic table, deep red plastic seat for Minh and small teal-blue seat for the cat, tall glass of condensed-milk iced coffee with simple dark straw. Top-left is the wide establishing shot with full seated Minh quietly setting down his glass and Mỡ sprawled on the neighboring blue seat. Top-right is the closer medium two-shot in the exact same arrangement, Minh sipping through the straw, Mỡ turned slightly from camera, one ear pointed and skeptical. Bottom-left is an intimate telephoto close-up of Mỡ upright on the blue seat, eyes half closed looking off screen left toward Minh, nosing judgmentally, with a sliver of iced coffee foreground. Bottom-right is a low medium-tight portrait of Mỡ upright staring straight into lens in a resigned deadpan, same seat, and Minh's forehead is on the red table in the distant background beyond the glass. These are charming miniature physical puppets with visibly handmade pressed fingertips, fully finished sets. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+    "O": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Exactly four separate complete portrait shots in a tight 2x2 grid, straight seam centered at x=50% and y=50%, no borders, no captions, no lettering. Each cell has independent portrait composition with essential acting inside middle 75% width and mostly above 70% height. Physical clay puppet faces, rough tool marks, pressed seams, paper grain, painted props and warm faded colors. Vietnamese city life, original characters, absolutely matte rather than glossy, no neon. Keep the same exact physical Minh puppet from the reference (face, hair, glasses and lanyard) but move him into a different miniature office environment. Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Four new views of the identical miniature Saigon office desk with an old beige molded clay computer, mustard sticky notes, plain clay mug, warm soft overhead fluorescent. Top-left hook: desk-side portrait close on deadpan Minh with gently sagging eyebrows and shiny clay phone held low in front, monitor behind. Top-right flashback: medium on cheerful Minh typing at the molded clay keyboard in front of exact same monitor and mug, energetic hands. Bottom-left: insert with the computer and keyboard, at least three flat blank mustard sticky note sheets distinctly staged around or directly on the beige monitor, no typography. Bottom-right: same Minh despondent slumped over his desk with shoulders down, gazing longingly at the coffee mug. Exact same puppet sculpting referenced. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing.",
+    "B": "Handcrafted claymation stop-motion animation still, Aardman-inspired miniature diorama, Exactly four separate complete portrait shots in a tight 2x2 grid, straight seam centered at x=50% and y=50%, no borders, no captions, no lettering. Each cell has independent portrait composition with essential acting inside middle 75% width and mostly above 70% height. Physical clay puppet faces, rough tool marks, pressed seams, paper grain, painted props and warm faded colors. Vietnamese city life, original characters, absolutely matte rather than glossy, no neon. Keep the exact coffee stall geography and physical puppets from the reference. Minh is a quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows. Mỡ is a chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers. Same small Saigon street coffee stall against mustard chipped plaster, skinny overhead utility cables, handmade rectangular blank kraft sign mounted high in back, small red plastic table, deep red plastic seat for Minh and small teal-blue seat for the cat, tall glass of condensed-milk iced coffee with simple dark straw. Top-left is a deliberate insert, side view of dark clay smartphone lying screen-up across red plastic stool, a warm off-white rectangle on screen with no words, iced coffee glass blurred behind it. Top-right is a very tight side portrait of Mỡ on teal blue stool with half closed eyes, one ear turned subtly toward Minh, the clay tool lines and thumbprint in the cheek clearly readable. Bottom-left is a 60mm portrait of same office worker frozen in deadpan disbelief, round glasses and blue ID lanyard fully readable, straw still between pursed lips, eyes dipped toward the phone. Bottom-right is a gentle alternative 75mm portrait of Mỡ upright looking directly into camera with faintly raised eyebrow and round orange cheeks, a screen direction reference for a tiny held stop-motion pose change. No signage letters. visible thumbprints and matte sculpted plasticine texture, miniature handmade props, warm cozy tabletop studio lighting, shallow depth of field, vertical 9:16 framing."
+  },
+  "v2": {
+    "brief_commit": "6cc5340",
+    "scene_6_audio_proof": {
+      "take": "audio/06-02.wav",
+      "cue": 14,
+      "srt_start": 36.95,
+      "srt_end": 39.67,
+      "speech_end": 39.38,
+      "pizzicato_original": 39.5,
+      "pizzicato_revised": 39.57
+    },
+    "subtitle_policy": {
+      "spoken_dialogue_layers": 1,
+      "font": "Baloo 2 ExtraBold",
+      "horizontal_center_px": 540,
+      "bottom_max_px": 1440,
+      "summary_cards": false,
+      "natural_prop_text": true
+    },
+    "subtitle_policy_commit": "067d9aa",
+    "retain_v1_still_plates": [
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "render_all_scenes_with_subtitle_policy": true,
+    "motion_pipeline": {
+      "fps_content": 12,
+      "fps_output": 24,
+      "eye_tracking": "local eyelid composites",
+      "retain_v1_plates": true,
+      "motion_source": "local_motion.py",
+      "audio_source": "audio/mix.wav"
+    }
+  },
+  "v3": {
+    "brief_commit": "c7de018",
+    "picture_source": "revisions/v2/final_draft.mp4",
+    "voice": "jm_kumo",
+    "tts_model": "hexgrad/Kokoro-82M"
+  },
+  "v4": {
+    "brief_commit": "47dbe8c",
+    "picture_source": "revisions/v3/final_draft.mp4",
+    "voice": "jf_alpha",
+    "tts_model": "hexgrad/Kokoro-82M"
+  },
+  "v5": {
+    "brief_commit": "6e98550",
+    "picture_source": "revisions/v4/final_draft.mp4",
+    "voice": "白上虎太郎 (Shirakami Kotarou)",
+    "tts_model": "VOICEVOX CORE 0.16.4 with voicevox_vvm 0.16.4 (9.vvm)",
+    "sigh": {
+      "input": "ふぅ…",
+      "style": 33,
+      "after_cue": 15,
+      "before_cue": 16,
+      "peak_dbfs": -21.5,
+      "file": "mo-sigh-source.wav",
+      "voicevox_kana": "フ'ウ",
+      "source_duration": 0.352,
+      "start": 44.48379166666667,
+      "end": 44.80235416666667,
+      "tempo_filter": 1.0959,
+      "background_rms_dbfs": -160.0
+    }
+  }
+}

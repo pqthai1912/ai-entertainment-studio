@@ -29,11 +29,7 @@
   ```
   Vũ Trụ 60s
   ```
-- **Tên người dùng (Handle):**
-  - Ưu tiên 1: `@vutru60s`
-  - Dự phòng 1 (nếu đã có người dùng): `@vutru60giay`
-  - Dự phòng 2: `@vutru60s.vn`
-  - Dự phòng 3: `@tramvutru60s`
+- **Tên người dùng (Handle):** `@vutru60sstudio` (`https://www.youtube.com/@vutru60sstudio` — đã kích hoạt chính thức vì `@vutru60s` đã có người sử dụng)
 - **Mô tả kênh (Description):**
   ```
   Chào mừng bạn đến với Vũ Trụ 60s — nơi những câu chuyện giả tưởng "Nếu như...", tình huống đời thường lật kèo và bí ẩn chớp nhoáng gói gọn trong chưa đầy 1 phút!

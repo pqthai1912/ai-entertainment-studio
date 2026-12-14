@@ -3,7 +3,7 @@
 - **Phiên bản:** v1.0 (Khởi tạo ngày 2026-12-14)
 - **Kênh mục tiêu:** YouTube (`UCbVzBGNM0w2SbVeqP4L6Gqw` — tái định vị từ kênh cũ `Gacha&Gacha`, lập ngày 24/06/2018)
 - **Tên thương hiệu mới:** **Vũ Trụ 60s**
-- **Handle ưu tiên:** `@vutru60s` (dự phòng: `@vutru60giay`, `@vutru60s.vn`)
+- **Handle chính thức (đã xuất bản):** `@vutru60sstudio` (`https://www.youtube.com/@vutru60sstudio`)
 - **Tagline:** *Mỗi ngày 1 cú bẻ lái không kịp trở tay.*
 - **Ngôn ngữ & thị trường:** Tiếng Việt — khán giả Việt Nam (16–34 tuổi, thích giải trí nhanh, giàu trí tưởng tượng, hài hước thông minh, plot twist bất ngờ).
 

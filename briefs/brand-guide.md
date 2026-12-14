@@ -96,8 +96,10 @@ Khi MCP `google-flow` đã được Dev gắn vào agent của Studio và Founde
 2. **Chiến lược Hybrid tiết kiệm credit:**
    - Chỉ gắn `"motion": "hero"` cho **TỐI ĐA 3 cảnh/tập** (ưu tiên **Cảnh 1 Hook `0–3s`** và **Cảnh chốt Punchline**).
    - Các cảnh còn lại tạo ảnh tĩnh (**Nano Banana** trong Flow) rồi ghép zoom/pan bằng FFmpeg.
-3. **Kiểm soát credit bắt buộc:**
-   - Trước mỗi lệnh tạo video, **luôn kiểm tra báo giá credit** (hoặc chạy `dry_run`). Không vượt quá mức trần credit cho phép của 1 tập.
+3. **Kiểm soát credit bắt buộc (Founder đã chốt ngày 2026-12-14):**
+   - **Trần ngân sách mỗi tập:** Tối đa **60 credit/tập** (tính cả tối đa 3 clip `"motion": "hero"` 9:16 + các ảnh tĩnh Nano Banana).
+   - **Ngân sách khởi tạo IP 1 lần (`assets/flow_characters.json` cho Minh & Mỡ):** Tối đa **20 credit** (tách riêng, không tính vào trần mỗi tập).
+   - Trước mỗi lệnh tạo video, **luôn kiểm tra báo giá credit** (hoặc chạy `dry_run`). Nếu vượt trần phải dừng ngay báo Producer xin Founder duyệt.
 4. **Hậu kỳ clip `"hero"` đồng bộ chất đất sét:**
    - Khi tạo clip `"hero"`, bắt buộc truyền `character_ids` của Minh/Mỡ và chọn tỷ lệ **`9:16`**.
    - Sau khi export MP4, chạy `bash tools/claymation_post.sh` để hạ nhịp stop-motion (`fps=12,fps=24`) và chuẩn hóa âm lượng **`-14 LUFS`** đồng bộ toàn tập.

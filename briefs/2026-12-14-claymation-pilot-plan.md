@@ -32,13 +32,8 @@
 
 ---
 
-## Cập nhật V2 — Nâng cấp 3 cảnh `"motion": "hero"` bằng Google Flow MCP (Founder đã duyệt trên Item 31)
-- **Ngân sách đã khóa (Item 35):** Tối đa **20 credit** khởi tạo IP 1 lần (`assets/flow_characters.json`: Minh & Mỡ) + tối đa **60 credit/tập** (bắt buộc chạy `dry_run` trước khi bấm tạo thật).
-- **3 cảnh `"motion": "hero"` (9:16, truyền `character_ids`):**
-  1. **Cảnh 1 — Hook (`0:00–0:03`):** Minh tại bàn làm việc công sở nhìn điện thoại báo lương rồi ví trống trơn (`Minh`).
-  2. **Cảnh 6 — Twist (`0:35–0:42`):** Minh ở quán cà phê vỉa hè ngậm ống hút nhận tin nhắn *"họp nhanh 5 phút"*, mặt đơ hoàn toàn (`Minh`, `Mỡ`).
-  3. **Cảnh 7 — Punchline (`0:42–0:49`):** Cận cảnh mèo Mỡ liếc khinh bỉ phán xét chốt hạ *"Lương về sống được năm phút. Còn họp năm phút thì kéo dài tới tối."* (`Mỡ`).
-- **5 cảnh còn lại (Cảnh 2, 3, 4, 5, 8):** Giữ ảnh tĩnh đất sét + zoom/pan FFmpeg để tiết kiệm credit.
-- **Chỉnh sửa âm thanh kèm theo (từ vòng nghe trực tiếp V1):**
-  - Thu lại hoặc đồng bộ câu thoại `06-02` (`0:36.9–0:39.6`) để chữ cuối đọc rõ **"nhé"** khớp phụ đề (bản V1 đọc thành `"nha"`), và dời `sfx_comedy_pizzicato_drop.mp3` sang sau khi dứt chữ `nhé` (+70 ms) tránh chồng 64 ms.
-- **Hậu kỳ & phụ đề bắt buộc (Founder chốt):** Chạy `bash tools/claymation_post.sh` (hạ nhịp `fps=12,fps=24`, loudness `-14 LUFS`); **BỎ HẲN thẻ tóm tắt `scene["card"]`** xếp chồng trên mọi cảnh — chỉ hiển thị **duy nhất 1 lớp phụ đề lời thoại** (Baloo 2 căn giữa tuyệt đối `x = 540`, đáy `y ≤ 1440 px`) và giữ chữ đạo cụ tự nhiên trong bối cảnh (`CÀ PHÊ SỮA ĐÁ`, giấy note). **Chờ Dev setup xong Google Flow MCP + Chrome `9222` rồi mới dựng lại clip V2.**
+## Cập nhật V2 (Chốt cuối — KHÔNG dùng Google Flow, dựng cục bộ có chớp mắt & vi chuyển động)
+- **Chỉ đạo mới nhất từ Founder (2026-12-14 14:17):** Bỏ hẳn Google Flow; dựng lại **Pilot Tập 1 V2** cục bộ ngay lập tức, **KHÔNG để hình khóa chết** — bắt buộc có **chớp mắt tự nhiên cho cả Minh và mèo Mỡ** kèm vi chuyển động stop-motion nhẹ (nhướn mày, tai mèo Mỡ giật nhẹ, nhịp thở/đầu/miệng theo câu thoại ở `12fps` đóng gói `24fps`).
+- **Phụ đề 1 lớp duy nhất (Founder chốt):** **BỎ HẲN hộp thẻ tóm tắt `scene["card"]`** xếp chồng ở cả 8 cảnh — chỉ giữ **duy nhất 1 lớp phụ đề lời thoại** (Baloo 2 ExtraBold căn giữa tuyệt đối `x = 540`, rộng `≤ 760 px`, đáy `y ≤ 1440 px`) và chữ đạo cụ tự nhiên trong bối cảnh (`CÀ PHÊ SỮA ĐÁ`, giấy note `TIỀN TRỌ`, `ĐIỆN NƯỚC`, `TRẢ GÓP`, `1 TIN NHẮN MỚI`).
+- **Âm thanh V2 đã Producer nghe xác nhận đạt:** Dùng bản mix V2 tại `revisions/v2/audio/` (`06-02.wav` đọc rõ chữ **"nhé"**, `sfx_comedy_pizzicato_drop.mp3` đã dời +70 ms sang `39,57s`, BGM `bgm_sly_bassoon_deadpan.mp3` `-22 dB` ngắt ở `0:42`, đủ 11 SFX Foley thật từ `assets/audio/`, tổng `-14 LUFS`, `TP ≤ -1.0 dBTP`).
+- **Kiểm tra & bàn giao:** Xuất `production/2026-12-14-claymation-pilot-01/final_draft.mp4` (`1080×1920`, H.264, `12fps` trên `24fps`), kèm bảng khung hình chứng minh rõ **nhịp chớp mắt của Minh & Mỡ** và **phụ đề 1 lớp căn giữa `x = 540`** rồi tag GrowthQA kiểm duyệt ngay!

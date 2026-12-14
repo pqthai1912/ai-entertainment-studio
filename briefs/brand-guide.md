@@ -87,24 +87,16 @@ Mỗi tập dài **45–60 giây** (tối đa **110–140 từ** lời thoại),
 
 ---
 
-## 6. Quy tắc dùng Google Flow MCP (Cách 2 — Hybrid tiết kiệm credit, dành cho Studio)
+## 6. Quy chuẩn Chuyển động Stop-Motion Cục bộ 0 Đồng (Thay thế Google Flow — Founder chốt 2026-12-14)
 
-Khi MCP `google-flow` đã được Dev gắn vào agent của Studio và Founder đã đăng nhập `https://flow.google.com` trên Chrome Remote Debugging (`--remote-debugging-port=9222`, profile `~/.flow-chrome`):
+Kênh **KHÔNG dùng Google Flow** nữa. Toàn bộ khâu dựng hình chạy cục bộ 0 đồng với nguyên tắc bắt buộc: **KHÔNG BAO GIỜ để hình khóa chết (static locked still chỉ zoom nhẹ)**.
 
-1. **Khởi tạo IP 1 lần duy nhất (`assets/flow_characters.json`, trong project `Minh & Mỡ` — `project_id: 6fbb16d6-2d70-49da-b8a2-0334946a327d`):**
-   - Trước khi dựng tập mới, kiểm tra tệp `assets/flow_characters.json`.
-   - Theo quyết định của Founder ngày 2026-12-14 (item 35), **dùng 2 ảnh tham chiếu Nano Banana trong đúng project `Minh & Mỡ` thay cho Character Builder**. Xác minh và dùng lại ID đã lưu; khi Producer bàn giao khởi tạo, kiểm tra báo giá (`dry_run: true`, trần cộng dồn 20 credit) và chỉ tạo ảnh tham chiếu còn thiếu cho Minh và Mỡ theo mô tả EN ở mục 2 + Style Prefix/Suffix ở mục 3, rồi lưu `project_id` và ID ảnh tham chiếu thật vào `assets/flow_characters.json`.
-2. **Chiến lược Hybrid tiết kiệm credit:**
-   - Chỉ gắn `"motion": "hero"` cho **TỐI ĐA 3 cảnh/tập** (ưu tiên **Cảnh 1 Hook `0–3s`** và **Cảnh chốt Punchline**).
-   - Các cảnh còn lại tạo ảnh tĩnh (**Nano Banana** trong Flow) rồi ghép zoom/pan bằng FFmpeg.
-3. **Kiểm soát credit bắt buộc (Founder đã chốt ngày 2026-12-14):**
-   - **Trần ngân sách mỗi tập:** Tối đa **60 credit/tập** (tính cả tối đa 3 clip `"motion": "hero"` 9:16 + các ảnh tĩnh Nano Banana).
-   - **Ngân sách khởi tạo IP 1 lần (`assets/flow_characters.json` cho Minh & Mỡ):** Tối đa **20 credit** (tách riêng, không tính vào trần mỗi tập).
-   - Chạy `dry_run: true` để xem báo giá trước mỗi lệnh tạo ảnh, video hoặc chân dung. Nếu thiếu báo giá hoặc vượt trần, dừng và báo Producer. Giữ nguyên mã cảnh khi đối soát một lệnh đã gửi.
-4. **Hậu kỳ clip `"hero"` đồng bộ chất đất sét:**
-   - Khi tạo clip `"hero"`, bắt buộc truyền `character_ids` của Minh và/hoặc Mỡ theo storyboard đã duyệt và chọn tỷ lệ **`9:16`**.
-   - Sau khi export MP4, chạy `bash tools/claymation_post.sh INPUT OUTPUT.mp4` để lấy nhịp stop-motion (`fps=12,fps=24`). Dùng script trên bản ghép có audio để chuẩn hóa toàn tập về **`-14 LUFS`**.
-5. **Xử lý lỗi an toàn (KHÔNG retry mù quáng):**
-   - Nếu MCP báo lỗi **reCAPTCHA**, **mất phiên đăng nhập Google**, **hết credit**, hoặc **không tìm thấy nút trên UI** → **DỪNG NGAY lập tức** và tag Producer báo rõ lỗi để Founder xử lý trực tiếp trên Chrome (hoặc duyệt qua Orca Mobile). Tuyệt đối không tự vượt CAPTCHA hay lặp lệnh mù quáng.
-
-Cấu hình máy, tham số từng công cụ và cách đối soát được ghi trong [hướng dẫn vận hành Flow cho Studio](flow-studio-runbook.md).
+1. **Chớp mắt bắt buộc cho cả Minh và mèo Mỡ:**
+   - Mọi cảnh có cận/trung mặt **Minh** hoặc **mèo Mỡ** đều phải có ít nhất 1–2 nhịp **chớp mắt đất sét tự nhiên** (mở → nửa khép → nhắm → mở trong 2–4 khung hình ở nhịp `12fps`, chu kỳ ~2.5–4 giây/lần), giữ nguyên tuyệt đối chất đất sét mờ và không làm méo mặt/kính/lông mèo.
+   - Ưu tiên tạo biến thể trạng thái mắt/miệng/tai theo phong cách stop-motion thủ công (sprite/overlay cục bộ hoặc cặp khung mở-nhắm đồng bộ nền) để hoạt động chắc chắn cho **cả Minh lẫn mèo Mỡ**.
+2. **Vi chuyển động stop-motion sống động (Micro-Motion ở `12fps` trên `24fps`):**
+   - Kết hợp chớp mắt với ít nhất 1 chuyển động phụ theo nội dung cảnh: **môi/miệng nhúc nhích khi thoại, nhướn mày / xệ mày, nghiêng đầu nhẹ, gõ phím, tai mèo Mỡ giật nhẹ, đuôi vẫy chậm, hoặc chuyển trạng thái tư thế giữa các câu thoại**.
+   - Xuất container **`24fps`** giữ nguyên bước nhảy chuyển động **`12fps`** (`1080×1920`, H.264) và chuẩn hóa loudness **`-14 LUFS`** (có thể chạy qua `tools/claymation_post.sh`).
+3. **Tiêu chuẩn kiểm duyệt mới cho GrowthQA:**
+   - [ ] Cả Minh và mèo Mỡ đều có chớp mắt nhìn thấy rõ trên chuỗi khung hình mẫu (không bị hình đứng im khóa chết)?
+   - [ ] Vùng mắt/kính của Minh và mắt/lông cam của Mỡ không bị nhòe, lệch hay biến dạng khi chớp mắt?

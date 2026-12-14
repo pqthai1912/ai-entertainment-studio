@@ -37,3 +37,14 @@
 - **Phụ đề 1 lớp duy nhất (Founder chốt):** **BỎ HẲN hộp thẻ tóm tắt `scene["card"]`** xếp chồng ở cả 8 cảnh — chỉ giữ **duy nhất 1 lớp phụ đề lời thoại** (Baloo 2 ExtraBold căn giữa tuyệt đối `x = 540`, rộng `≤ 760 px`, đáy `y ≤ 1440 px`) và chữ đạo cụ tự nhiên trong bối cảnh (`CÀ PHÊ SỮA ĐÁ`, giấy note `TIỀN TRỌ`, `ĐIỆN NƯỚC`, `TRẢ GÓP`, `1 TIN NHẮN MỚI`).
 - **Âm thanh V2 đã Producer nghe xác nhận đạt:** Dùng bản mix V2 tại `revisions/v2/audio/` (`06-02.wav` đọc rõ chữ **"nhé"**, `sfx_comedy_pizzicato_drop.mp3` đã dời +70 ms sang `39,57s`, BGM `bgm_sly_bassoon_deadpan.mp3` `-22 dB` ngắt ở `0:42`, đủ 11 SFX Foley thật từ `assets/audio/`, tổng `-14 LUFS`, `TP ≤ -1.0 dBTP`).
 - **Kiểm tra & bàn giao:** Xuất `production/2026-12-14-claymation-pilot-01/final_draft.mp4` (`1080×1920`, H.264, `12fps` trên `24fps`), kèm bảng khung hình chứng minh rõ **nhịp chớp mắt của Minh & Mỡ** và **phụ đề 1 lớp căn giữa `x = 540`** rồi tag GrowthQA kiểm duyệt ngay!
+
+## Cập nhật V3 (Founder chốt 2026-12-14 15:03 — Voice mèo Mỡ tiếng Nhật `nya nya` + Vietsub)
+- **Giữ nguyên 100% từ V2 đã duyệt:** Phần hình ảnh đất sét có chớp mắt & vi chuyển động, giọng tiếng Việt của Minh (Cảnh 1–6), BGM/11 Foley thật, và **phụ đề Vietsub 1 lớp duy nhất** (`Baloo 2 ExtraBold`, căn giữa `x = 540`, đáy `y ≤ 1440 px`).
+- **Thay riêng giọng mèo Mỡ (Cảnh 7 & Cảnh 8) sang TTS tiếng Nhật kiểu mèo (`nya nya`, tỉnh rụi phán xét)**, giữ nguyên phụ đề Vietsub tiếng Việt hiện trên màn hình:
+  - **Cảnh 7 (`0:42–0:49`):**
+    - *Vietsub:* `"Lương về sống được năm phút."` / `"Còn họp năm phút thì kéo dài tới tối."`
+    - *Lời đọc JP (`nya`):* `給料は五分しか持たないにゃ。` / `でも、五分の会議は夜まで続くにゃ。`
+  - **Cảnh 8 (`0:49–0:54`):**
+    - *Vietsub:* `"Tháng này, lương bạn trụ được mấy phút?"`
+    - *Lời đọc JP (`nya`):* `今月、あんたの給料は何分持ったにゃ？`
+- **Hậu kỳ V3:** Dùng TTS tiếng Nhật tự nhiên (ưu tiên giọng trầm/tỉnh rụi hoặc mèo biểu cảm như `edge-tts` `ja-JP` / `Kokoro-82M` JP), canh khớp thời lượng 7s (Cảnh 7) & 5s (Cảnh 8), giữ BGM tắt ở `0:42`, rimshot sau câu chốt Cảnh 7, mix tổng `-14 LUFS` (`TP ≤ -1.0 dBTP`).

@@ -22,7 +22,8 @@ Mọi tập phim phải xoay quanh 2 nhân vật chính dưới đây để xây
 - **Visual Lock (EN):** `quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows`.
 
 ### Nhân vật 2: Mỡ (Mèo mướp vàng vỉa hè)
-- **Tính cách:** Mèo mướp cam béo ú sống ở quán cà phê trước cửa công ty. Không nói nhiều (hoặc chỉ có suy nghĩ nội tâm bằng giọng trầm phán xét), chuyên nhìn Minh bằng ánh mắt khinh bỉ nhẹ nhưng vẫn hay ngồi cạnh nghe Minh than thở.
+- **Tính cách:** Mèo mướp cam béo ú sống ở quán cà phê trước cửa công ty. Không nói nhiều, chuyên nhìn Minh bằng ánh mắt khinh bỉ nhẹ nhưng vẫn hay ngồi cạnh nghe Minh than thở.
+- **Voice Lock (Founder chốt 2026-12-14):** Mỡ nói **giọng tiếng Nhật kiểu mèo (`...にゃ / nya nya`, trầm hoặc tỉnh rụi phán xét)**, kèm **phụ đề tiếng Việt (Vietsub)** hiển thị trên màn hình để người xem đọc là hiểu ngay (giữ nguyên chuẩn 1 lớp phụ đề duy nhất căn giữa `x = 540`).
 - **Visual Lock (EN):** `chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers`.
 
 ### Bối cảnh lặp lại (Recurring Locations)
@@ -56,7 +57,7 @@ Mỗi tập dài **45–60 giây** (tối đa **110–140 từ** lời thoại),
 **Quy tắc viết thoại TTS tiếng Việt:**
 - Mỗi câu ngắn dưới 15 từ, ngắt nhịp rõ bằng dấu phẩy và dấu chấm.
 - Dùng từ ngữ đời sống tự nhiên (tránh từ Hán-Việt nặng nề hoặc câu dịch cứng từ tiếng Anh).
-- Nếu có thoại nội tâm của mèo Mỡ, ghi chú rõ `[MỠ — giọng trầm phán xét]` để Studio phân biệt với giọng Minh.
+- Nếu có thoại của mèo Mỡ, ghi chú rõ `[MỠ — giọng Nhật nya nya]` kèm **cả câu tiếng Nhật có đuôi `にゃ` (`nya`) tự nhiên** (cho Studio chạy TTS tiếng Nhật) và **bản Vietsub ngắn gọn** (hiển thị làm phụ đề trên màn hình).
 
 **Quy trình bắt trend bằng `last30days`:**
 - Trước khi viết kịch bản mới, Writer chạy tra cứu xu hướng công khai 30 ngày gần nhất (không đọc cookie cá nhân) bằng `last30days` (ví dụ: chủ đề lương về, deadline cuối năm, họp hành vô nghĩa, cà phê vỉa hè, tăng ca) để lấy chất liệu đời thực sắc bén, sau đó chuyển hóa thành tình huống hài tỉnh rụi của **Minh & Mỡ**.

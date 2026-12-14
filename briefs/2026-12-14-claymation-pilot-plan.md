@@ -29,3 +29,16 @@
   1. Writer chạy `last30days` (tìm nguồn công khai), viết & commit `scripts/2026-12-14-claymation-pilot-01.md` → tag Producer duyệt định vị.
   2. Producer duyệt xong → tag Studio dựng `production/2026-12-14-claymation-pilot-01/final_draft.mp4`.
   3. Studio xong → tag GrowthQA kiểm duyệt đầy đủ checklist v2.0 (nhân vật, chất liệu đất sét, `12fps/24fps`, phụ đề căn giữa `x=540`, âm thanh thật `-14 LUFS`) → tag Producer trình Founder duyệt cuối.
+
+---
+
+## Cập nhật V2 — Nâng cấp 3 cảnh `"motion": "hero"` bằng Google Flow MCP (Founder đã duyệt trên Item 31)
+- **Ngân sách đã khóa (Item 35):** Tối đa **20 credit** khởi tạo IP 1 lần (`assets/flow_characters.json`: Minh & Mỡ) + tối đa **60 credit/tập** (bắt buộc chạy `dry_run` trước khi bấm tạo thật).
+- **3 cảnh `"motion": "hero"` (9:16, truyền `character_ids`):**
+  1. **Cảnh 1 — Hook (`0:00–0:03`):** Minh tại bàn làm việc công sở nhìn điện thoại báo lương rồi ví trống trơn (`Minh`).
+  2. **Cảnh 6 — Twist (`0:35–0:42`):** Minh ở quán cà phê vỉa hè ngậm ống hút nhận tin nhắn *"họp nhanh 5 phút"*, mặt đơ hoàn toàn (`Minh`, `Mỡ`).
+  3. **Cảnh 7 — Punchline (`0:42–0:49`):** Cận cảnh mèo Mỡ liếc khinh bỉ phán xét chốt hạ *"Lương về sống được năm phút. Còn họp năm phút thì kéo dài tới tối."* (`Mỡ`).
+- **5 cảnh còn lại (Cảnh 2, 3, 4, 5, 8):** Giữ ảnh tĩnh đất sét + zoom/pan FFmpeg để tiết kiệm credit.
+- **Chỉnh sửa âm thanh kèm theo (từ vòng nghe trực tiếp V1):**
+  - Thu lại hoặc đồng bộ câu thoại `06-02` (`0:36.9–0:39.6`) để chữ cuối đọc rõ **"nhé"** khớp phụ đề (bản V1 đọc thành `"nha"`), và dời `sfx_comedy_pizzicato_drop.mp3` sang sau khi dứt chữ `nhé` (+70 ms) tránh chồng 64 ms.
+- **Hậu kỳ bắt buộc:** Chạy `bash tools/claymation_post.sh` (hạ nhịp `fps=12,fps=24`, loudness `-14 LUFS`), giữ phụ đề Baloo 2 căn giữa tuyệt đối `x = 540`, đáy `y ≤ 1440 px`.

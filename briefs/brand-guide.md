@@ -70,8 +70,9 @@ Mỗi tập dài **45–60 giây** (tối đa **110–140 từ** lời thoại),
   - Sử dụng bộ âm thanh thật đã chuẩn hóa trong **`assets/audio/`** (xem `assets/audio/MANIFEST.md`): nhạc nền acoustic/ukulele hoặc deadpan jazz ở mức **`-22 dB`** dưới thoại (ducking mượt), SFX Foley thật đặt tinh tế không đè phụ âm đầu của lời đọc.
   - Tổng thể loudness đạt **`-14 LUFS`** (±0.5 LU), true peak **`≤ -1.0 dBTP`**.
   - Nếu kịch bản cần SFX đặc thù ngoài 15 tệp có sẵn, Studio báo Producer lấy thêm từ ChatCut Library / `submit_sound` / `media-use` (hoặc dùng `media-use` nếu đã có key), không tự chế bằng NumPy.
-- **Phụ đề (FIX LỖI LỆCH CENTER — BẮT BUỘC):**
-  - **Căn giữa ngang tuyệt đối tại `x = 540` (`W // 2` trên khung `1080×1920`)** — CẤM đặt lệch sang trái (`x=493` hay `x=500`). Mọi khung text/badge cũng căn giữa `x = 540` trừ khi là bong bóng thoại gắn với nhân vật.
+- **Phụ đề (FIX LỖI LỆCH CENTER & BỎ CHỒNG 2 LỚP CHỮ — BẮT BUỘC):**
+  - **CHỈ HIỂN THỊ DUY NHẤT 1 LỚP PHỤ ĐỀ LỜI THOẠI** (đồng bộ `.srt`). **BỎ HẲN hộp thẻ tóm tắt (`scene["card"]` / headline badge) xếp chồng lên phụ đề** ở mọi cảnh để không lặp chữ và không che bối cảnh đất sét. Chỉ giữ chữ đạo cụ tự nhiên gắn trong bối cảnh (biển `"CÀ PHÊ SỮA ĐÁ"`, giấy note `"TIỀN TRỌ"`...).
+  - **Căn giữa ngang tuyệt đối tại `x = 540` (`W // 2` trên khung `1080×1920`)** — CẤM đặt lệch sang trái (`x=493` hay `x=500`).
   - Chiều rộng hộp phụ đề tối đa **`740–760 px`** (chừa đều hai bên trái/phải ≥ 160 px để vừa căn giữa chuẩn mắt vừa không đụng cột nút bên phải của Shorts/TikTok/Reels).
   - **Font tròn dày dễ đọc** (kiểu thủ công/comic nhẹ, hỗ trợ đầy đủ dấu tiếng Việt như `Baloo 2 Bold/ExtraBold`, `Nunito ExtraBold`, hoặc `Fredoka` có glyph Việt), viền tối dày, nền hộp tối ấm mờ nhẹ (tùy chọn).
   - **Vùng an toàn dọc:** Đáy hộp phụ đề đặt cách đáy màn hình **tối thiểu 25%** (`y_bottom ≤ 1440 px` trên chiều cao `1920 px`) để không bị UI YouTube Shorts / TikTok / Reels che.
@@ -80,7 +81,7 @@ Mỗi tập dài **45–60 giây** (tối đa **110–140 từ** lời thoại),
   - [ ] Mèo Mỡ đúng màu lông cam mướp, dáng béo tròn, ánh mắt phán xét?
   - [ ] Bề mặt nhân vật có chất liệu đất sét mờ (có dấu tay/vết nặn), KHÔNG bị biến thành 3D nhựa bóng hay neon?
   - [ ] Nhịp video đúng chất stop-motion `12fps` trên container `24fps`?
-  - [ ] Phụ đề **căn giữa chính xác `x = 540`** (sai lệch đối xứng trái-phải ≤ 4 px), font tròn dày, đáy hộp `y ≤ 1440 px`, không sai chính tả tiếng Việt?
+  - [ ] **Chỉ có duy nhất 1 lớp phụ đề lời thoại** (KHÔNG có thẻ tóm tắt `scene["card"]` xếp chồng), căn giữa chính xác `x = 540` (sai lệch đối xứng trái-phải ≤ 4 px), font tròn dày, đáy hộp `y ≤ 1440 px`, không sai chính tả tiếng Việt?
   - [ ] Âm thanh dùng BGM/SFX thật từ `assets/audio/` (không có tiếng beep/sóng sine tự chế), nhạc `-22 dB`, tổng `-14 LUFS`, phát âm rõ không bị SFX đè?
 - **An toàn chính sách YouTube:** 100% kịch bản/nhân vật/âm thanh nguyên bản & an toàn thương mại, không bạo lực/nhạy cảm/phỉ báng thương hiệu thật.
 
@@ -92,16 +93,18 @@ Khi MCP `google-flow` đã được Dev gắn vào agent của Studio và Founde
 
 1. **Khởi tạo IP 1 lần duy nhất (`assets/flow_characters.json`):**
    - Trước khi dựng tập mới, kiểm tra tệp `assets/flow_characters.json`.
-   - Nếu chưa có, dùng MCP `google-flow` tạo 2 nhân vật chuẩn (**Minh** và **Mỡ**) theo đúng mô tả EN ở mục 2, rồi lưu lại `project_id` và `character_ids` vào `assets/flow_characters.json` để dùng lại cho mọi tập sau.
+   - Xác minh và dùng lại ID đã lưu. Khi Producer bàn giao khởi tạo, kiểm tra báo giá và chỉ tạo nhân vật còn thiếu theo mô tả EN ở mục 2. MCP ghi `project_id` và ID đã xác minh vào `assets/flow_characters.json`.
 2. **Chiến lược Hybrid tiết kiệm credit:**
    - Chỉ gắn `"motion": "hero"` cho **TỐI ĐA 3 cảnh/tập** (ưu tiên **Cảnh 1 Hook `0–3s`** và **Cảnh chốt Punchline**).
    - Các cảnh còn lại tạo ảnh tĩnh (**Nano Banana** trong Flow) rồi ghép zoom/pan bằng FFmpeg.
 3. **Kiểm soát credit bắt buộc (Founder đã chốt ngày 2026-12-14):**
    - **Trần ngân sách mỗi tập:** Tối đa **60 credit/tập** (tính cả tối đa 3 clip `"motion": "hero"` 9:16 + các ảnh tĩnh Nano Banana).
    - **Ngân sách khởi tạo IP 1 lần (`assets/flow_characters.json` cho Minh & Mỡ):** Tối đa **20 credit** (tách riêng, không tính vào trần mỗi tập).
-   - Trước mỗi lệnh tạo video, **luôn kiểm tra báo giá credit** (hoặc chạy `dry_run`). Nếu vượt trần phải dừng ngay báo Producer xin Founder duyệt.
+   - Chạy `dry_run: true` để xem báo giá trước mỗi lệnh tạo ảnh, video hoặc chân dung. Nếu thiếu báo giá hoặc vượt trần, dừng và báo Producer. Giữ nguyên mã cảnh khi đối soát một lệnh đã gửi.
 4. **Hậu kỳ clip `"hero"` đồng bộ chất đất sét:**
    - Khi tạo clip `"hero"`, bắt buộc truyền `character_ids` của Minh/Mỡ và chọn tỷ lệ **`9:16`**.
-   - Sau khi export MP4, chạy `bash tools/claymation_post.sh` để hạ nhịp stop-motion (`fps=12,fps=24`) và chuẩn hóa âm lượng **`-14 LUFS`** đồng bộ toàn tập.
+   - Sau khi export MP4, chạy `bash tools/claymation_post.sh INPUT OUTPUT.mp4` để lấy nhịp stop-motion (`fps=12,fps=24`). Dùng script trên bản ghép có audio để chuẩn hóa toàn tập về **`-14 LUFS`**.
 5. **Xử lý lỗi an toàn (KHÔNG retry mù quáng):**
    - Nếu MCP báo lỗi **reCAPTCHA**, **mất phiên đăng nhập Google**, **hết credit**, hoặc **không tìm thấy nút trên UI** → **DỪNG NGAY lập tức** và tag Producer báo rõ lỗi để Founder xử lý trực tiếp trên Chrome (hoặc duyệt qua Orca Mobile). Tuyệt đối không tự vượt CAPTCHA hay lặp lệnh mù quáng.
+
+Cấu hình máy, tham số từng công cụ và cách đối soát được ghi trong [hướng dẫn vận hành Flow cho Studio](flow-studio-runbook.md).

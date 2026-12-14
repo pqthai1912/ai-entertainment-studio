@@ -41,4 +41,4 @@
 - **5 cảnh còn lại (Cảnh 2, 3, 4, 5, 8):** Giữ ảnh tĩnh đất sét + zoom/pan FFmpeg để tiết kiệm credit.
 - **Chỉnh sửa âm thanh kèm theo (từ vòng nghe trực tiếp V1):**
   - Thu lại hoặc đồng bộ câu thoại `06-02` (`0:36.9–0:39.6`) để chữ cuối đọc rõ **"nhé"** khớp phụ đề (bản V1 đọc thành `"nha"`), và dời `sfx_comedy_pizzicato_drop.mp3` sang sau khi dứt chữ `nhé` (+70 ms) tránh chồng 64 ms.
-- **Hậu kỳ bắt buộc:** Chạy `bash tools/claymation_post.sh` (hạ nhịp `fps=12,fps=24`, loudness `-14 LUFS`), giữ phụ đề Baloo 2 căn giữa tuyệt đối `x = 540`, đáy `y ≤ 1440 px`.
+- **Hậu kỳ & phụ đề bắt buộc (Founder chốt):** Chạy `bash tools/claymation_post.sh` (hạ nhịp `fps=12,fps=24`, loudness `-14 LUFS`); **BỎ HẲN thẻ tóm tắt `scene["card"]`** xếp chồng trên mọi cảnh — chỉ hiển thị **duy nhất 1 lớp phụ đề lời thoại** (Baloo 2 căn giữa tuyệt đối `x = 540`, đáy `y ≤ 1440 px`) và giữ chữ đạo cụ tự nhiên trong bối cảnh (`CÀ PHÊ SỮA ĐÁ`, giấy note). **Chờ Dev setup xong Google Flow MCP + Chrome `9222` rồi mới dựng lại clip V2.**

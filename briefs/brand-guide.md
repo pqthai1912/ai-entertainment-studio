@@ -83,3 +83,23 @@ Mỗi tập dài **45–60 giây** (tối đa **110–140 từ** lời thoại),
   - [ ] Phụ đề **căn giữa chính xác `x = 540`** (sai lệch đối xứng trái-phải ≤ 4 px), font tròn dày, đáy hộp `y ≤ 1440 px`, không sai chính tả tiếng Việt?
   - [ ] Âm thanh dùng BGM/SFX thật từ `assets/audio/` (không có tiếng beep/sóng sine tự chế), nhạc `-22 dB`, tổng `-14 LUFS`, phát âm rõ không bị SFX đè?
 - **An toàn chính sách YouTube:** 100% kịch bản/nhân vật/âm thanh nguyên bản & an toàn thương mại, không bạo lực/nhạy cảm/phỉ báng thương hiệu thật.
+
+---
+
+## 6. Quy tắc dùng Google Flow MCP (Cách 2 — Hybrid tiết kiệm credit, dành cho Studio)
+
+Khi MCP `google-flow` đã được Dev gắn vào agent của Studio và Founder đã đăng nhập `https://flow.google.com` trên Chrome Remote Debugging (`--remote-debugging-port=9222`, profile `~/.flow-chrome`):
+
+1. **Khởi tạo IP 1 lần duy nhất (`assets/flow_characters.json`):**
+   - Trước khi dựng tập mới, kiểm tra tệp `assets/flow_characters.json`.
+   - Nếu chưa có, dùng MCP `google-flow` tạo 2 nhân vật chuẩn (**Minh** và **Mỡ**) theo đúng mô tả EN ở mục 2, rồi lưu lại `project_id` và `character_ids` vào `assets/flow_characters.json` để dùng lại cho mọi tập sau.
+2. **Chiến lược Hybrid tiết kiệm credit:**
+   - Chỉ gắn `"motion": "hero"` cho **TỐI ĐA 3 cảnh/tập** (ưu tiên **Cảnh 1 Hook `0–3s`** và **Cảnh chốt Punchline**).
+   - Các cảnh còn lại tạo ảnh tĩnh (**Nano Banana** trong Flow) rồi ghép zoom/pan bằng FFmpeg.
+3. **Kiểm soát credit bắt buộc:**
+   - Trước mỗi lệnh tạo video, **luôn kiểm tra báo giá credit** (hoặc chạy `dry_run`). Không vượt quá mức trần credit cho phép của 1 tập.
+4. **Hậu kỳ clip `"hero"` đồng bộ chất đất sét:**
+   - Khi tạo clip `"hero"`, bắt buộc truyền `character_ids` của Minh/Mỡ và chọn tỷ lệ **`9:16`**.
+   - Sau khi export MP4, chạy `bash tools/claymation_post.sh` để hạ nhịp stop-motion (`fps=12,fps=24`) và chuẩn hóa âm lượng **`-14 LUFS`** đồng bộ toàn tập.
+5. **Xử lý lỗi an toàn (KHÔNG retry mù quáng):**
+   - Nếu MCP báo lỗi **reCAPTCHA**, **mất phiên đăng nhập Google**, **hết credit**, hoặc **không tìm thấy nút trên UI** → **DỪNG NGAY lập tức** và tag Producer báo rõ lỗi để Founder xử lý trực tiếp trên Chrome (hoặc duyệt qua Orca Mobile). Tuyệt đối không tự vượt CAPTCHA hay lặp lệnh mù quáng.

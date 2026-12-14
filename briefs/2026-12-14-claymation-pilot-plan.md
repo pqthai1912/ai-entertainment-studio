@@ -48,3 +48,18 @@
     - *Vietsub:* `"Tháng này, lương bạn trụ được mấy phút?"`
     - *Lời đọc JP (`nya`):* `今月、あんたの給料は何分持ったにゃ？`
 - **Hậu kỳ V3:** Dùng TTS tiếng Nhật tự nhiên (ưu tiên giọng trầm/tỉnh rụi hoặc mèo biểu cảm như `edge-tts` `ja-JP` / `Kokoro-82M` JP), canh khớp thời lượng 7s (Cảnh 7) & 5s (Cảnh 8), giữ BGM tắt ở `0:42`, rimshot sau câu chốt Cảnh 7, mix tổng `-14 LUFS` (`TP ≤ -1.0 dBTP`).
+
+## Cập nhật V5 (Founder chốt 2026-12-14 15:58 — Mỡ là MÈO ĐỰC: giọng nam Nhật dễ thương + thở dài + giàu cảm xúc)
+- **Chỉ đạo trực tiếp từ Founder trên item 31:** *"Này mèo đực mà ta, giọng dễ thương 1 anh chàng mèo, kèm tiếng thở dài, có cảm xúc hơn."*
+- **Điều chỉnh riêng thoại mèo Mỡ (Cảnh 7 & Cảnh 8 — 3 câu 15, 16, 17):**
+  - **Giới tính & chất giọng:** Chuyển từ giọng nữ `jf_alpha` (V4) sang **giọng nam Nhật trẻ, dễ thương kiểu "một anh chàng mèo"** (*boyish / cute young male Japanese voice*, tuyệt đối không dùng giọng nữ và không quay về giọng nam trầm phẳng đơn điệu `jm_kumo`).
+  - **Cảm xúc & tiếng thở dài (bắt buộc):**
+    - Ngữ điệu phải **có cảm xúc, lên xuống sinh động** (nghe như anh chàng mèo ngán ngẩm nhưng đáng yêu đang phán xét đời văn phòng của Minh).
+    - **Chèn tiếng thở dài nhẹ tự nhiên** (*はぁ… / ふぅ…*) mở đầu câu 15 (`00:42` lúc Mỡ bắt đầu lên tiếng sau cảnh sếp gọi họp 5 phút) — hoặc kết hợp thở dài nhẹ tự nhiên giữa nhịp thoại — sao cho mộc mạc, hài duyên và không làm hụt nhịp Vietsub.
+  - **Đuôi `にゃー` (`nyaa`) rõ ràng ở cả 3 câu:**
+    - Câu 15 (`00:42–00:44.8`): `[thở dài nhẹ] 給料は5分しか持たない、にゃー。` (*"Lương về sống được năm phút."*)
+    - Câu 16 (`00:45.0–00:47.7`): `でも、5分の会議は夜まで続く、にゃー。` (*"Còn họp năm phút thì kéo dài tới tối."*)
+    - Câu 17 (`00:49.8–00:52.8`): `今月、あんたの給料は何分持った、にゃー？` (*"Tháng này, lương bạn trụ được mấy phút?"*)
+    - Tránh nén tốc độ quá gấp ở câu 15 (như +21% ở V4); căn chỉnh thoáng trong khung 7 giây của Cảnh 7 sao cho tiếng thở dài + câu 15 + câu 16 + rimshot tách sạch, tự nhiên.
+- **Giữ nguyên 100% từ V2/V4:** Luồng hình đất sét `1080×1920` H.264 `12fps` trên `24fps` có chớp mắt Minh & Mỡ + vi chuyển động, giọng Minh tiếng Việt (Cảnh 1–6), 1 lớp Vietsub `Baloo 2 ExtraBold` căn giữa `x = 540` (đáy `y ≤ 1440 px`), BGM & 11 Foley thật, tổng loudness `-14 LUFS` (`TP ≤ -1.0 dBTP`).
+- **Đầu ra bàn giao:** Lưu bản V4 vào `revisions/v4/`, xuất bản V5 tại `production/2026-12-14-claymation-pilot-01/final_draft.mp4` kèm tệp nghe thử `revisions/v5/audio/review_00-42_00-54.wav` cho Producer nghe kiểm tra trực tiếp trước khi chuyển GrowthQA.

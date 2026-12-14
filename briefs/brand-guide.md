@@ -21,9 +21,9 @@ Mọi tập phim phải xoay quanh 2 nhân vật chính dưới đây để xây
 - **Tính cách:** Hiền lành, hay cả nể, lúc nào cũng trong trạng thái hơi thiếu ngủ nhưng rất hay tự trấn an bản thân bằng những lý lẽ hài hước.
 - **Visual Lock (EN):** `quirky 27-year-old Vietnamese male office worker made of sculpted plasticine clay, messy short black clay hair, round black-rimmed glasses, slightly wrinkled white button-up shirt with rolled-up sleeves, blue lanyard ID badge around neck, dark charcoal trousers, brown clay shoes, expressive slightly tired eyebrows`.
 
-### Nhân vật 2: Mỡ (Mèo mướp vàng vỉa hè)
-- **Tính cách:** Mèo mướp cam béo ú sống ở quán cà phê trước cửa công ty. Không nói nhiều, chuyên nhìn Minh bằng ánh mắt khinh bỉ nhẹ nhưng vẫn hay ngồi cạnh nghe Minh than thở.
-- **Voice Lock (Founder chốt 2026-12-14):** Mỡ nói **giọng tiếng Nhật cao/dễ thương kiểu mèo (`...にゃ / nya nya`)** — tạo độ tương phản hài hước với ánh mắt khinh bỉ tỉnh rụi — nhấn rõ tiếng **`にゃ` (`nya`)** ở cuối mọi câu (tránh đọc lướt thành `na`), kèm **phụ đề tiếng Việt (Vietsub)** hiển thị trên màn hình (giữ nguyên chuẩn 1 lớp phụ đề duy nhất căn giữa `x = 540`).
+### Nhân vật 2: Mỡ (Mèo đực mướp vàng vỉa hè)
+- **Tính cách:** Anh chàng mèo đực mướp cam béo ú sống ở quán cà phê trước cửa công ty. Không nói nhiều, chuyên nhìn Minh bằng ánh mắt phán xét tỉnh rụi nhưng vẫn hay ngồi cạnh nghe Minh than thở rồi khẽ thở dài châm chọc duyên dáng.
+- **Voice Lock (Founder chốt 2026-12-14):** Mỡ là **mèo đực** — dùng **giọng nam Nhật trẻ, dễ thương kiểu "một anh chàng mèo"** (*boyish / cute young male Japanese voice*, KHÔNG dùng giọng nữ như `jf_alpha` và KHÔNG dùng giọng đàn ông trầm khô/phẳng như `jm_kumo` đơn điệu), **giàu cảm xúc hơn** (có lên xuống ngữ điệu tự nhiên, pha chút lười biếng/đồng cảm/phán xét), **kèm tiếng thở dài nhẹ tự nhiên** (*はぁ… / ふぅ…*) trước hoặc giữa nhịp câu chốt, nhấn rõ tiếng **`にゃー` (`nyaa`)** ở cuối mọi câu, đi kèm **phụ đề tiếng Việt (Vietsub)** hiển thị trên màn hình (giữ nguyên chuẩn 1 lớp phụ đề duy nhất căn giữa `x = 540`).
 - **Visual Lock (EN):** `chubby orange tabby cat made of sculpted plasticine clay, thick sculpted fur strokes, half-closed judgmental eyes, tiny pink clay nose, white whiskers`.
 
 ### Bối cảnh lặp lại (Recurring Locations)
